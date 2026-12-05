@@ -3780,15 +3780,15 @@
           "name": "Na ptich'ih pravah zdes'",
           "abbrev": "DM",
           "manager": "David",
-          "rating": 47.8,
-          "form": 45.5,
-          "season": 48.6,
+          "rating": 48.0,
+          "form": 45.8,
+          "season": 48.7,
           "result": 55.6,
-          "week": 40.4,
-          "expected": "25.7-27.3-1.0",
-          "expected_pct": 48.6,
+          "week": 40.9,
+          "expected": "25.8-27.3-0.9",
+          "expected_pct": 48.7,
           "actual": "30-24-0",
-          "luck": 3.8,
+          "luck": 3.7,
           "cat_ranks": [
             {
               "key": "FG%",
@@ -3880,7 +3880,7 @@
             },
             {
               "key": "TO",
-              "rank": 2
+              "rank": 3
             }
           ]
         },
@@ -4060,15 +4060,15 @@
           "name": "MogTeam",
           "abbrev": "MOG",
           "manager": "Kolya",
-          "rating": 32.4,
-          "form": 32.2,
-          "season": 36.8,
+          "rating": 32.3,
+          "form": 32.0,
+          "season": 36.7,
           "result": 25.9,
-          "week": 31.8,
-          "expected": "19.5-33.8-0.6",
-          "expected_pct": 36.8,
+          "week": 31.3,
+          "expected": "19.5-33.9-0.5",
+          "expected_pct": 36.7,
           "actual": "14-40-0",
-          "luck": -5.9,
+          "luck": -5.8,
           "cat_ranks": [
             {
               "key": "FG%",
@@ -4332,7 +4332,7 @@
           },
           {
             "key": "TO",
-            "home_pct": 41,
+            "home_pct": 42,
             "home": "57",
             "away": "54"
           }
@@ -4564,9 +4564,9 @@
       "rank": 1,
       "team_id": 11,
       "name": "LeBron's Loud Team",
-      "played": 49.0,
+      "played": 49.1,
       "played_n": 6,
-      "ahead": 47.4,
+      "ahead": 47.5,
       "ahead_n": 10,
       "next": "ZeeBo Grit'n'Grind",
       "ahead_rank": 11
@@ -4577,7 +4577,7 @@
       "name": "Lyubasik Titan's",
       "played": 46.0,
       "played_n": 6,
-      "ahead": 47.4,
+      "ahead": 47.5,
       "ahead_n": 10,
       "next": "Far East Dynasty",
       "ahead_rank": 12
@@ -4597,7 +4597,7 @@
       "rank": 4,
       "team_id": 8,
       "name": "ChopLand",
-      "played": 51.5,
+      "played": 51.6,
       "played_n": 6,
       "ahead": 49.5,
       "ahead_n": 10,
@@ -4652,7 +4652,7 @@
       "rank": 9,
       "team_id": 7,
       "name": "ZeeBo Grit'n'Grind",
-      "played": 51.0,
+      "played": 51.1,
       "played_n": 6,
       "ahead": 51.3,
       "ahead_n": 10,
@@ -4889,7 +4889,7 @@
           "key": "TO",
           "value": "70",
           "raw": 69.75,
-          "z": -0.42
+          "z": -0.43
         }
       ],
       "strong": [
@@ -5163,8 +5163,8 @@
         {
           "key": "TO",
           "value": "58",
-          "raw": 57.9444,
-          "z": 1.02
+          "raw": 57.7778,
+          "z": 1.04
         }
       ],
       "strong": [
@@ -5851,7 +5851,7 @@
         {
           "period_id": 6,
           "label": "Матчап 6",
-          "rating": 47.8,
+          "rating": 48.0,
           "rank": 7
         }
       ]
@@ -6066,7 +6066,7 @@
         {
           "period_id": 6,
           "label": "Матчап 6",
-          "rating": 32.4,
+          "rating": 32.3,
           "rank": 12
         }
       ]
