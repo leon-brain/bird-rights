@@ -4109,378 +4109,1060 @@
           ]
         }
       ]
+    },
+    {
+      "period_id": 7,
+      "label": "Матчап 7",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "is_playoff": false,
+      "matchups_counted": 7,
+      "rows": [
+        {
+          "rank": 1,
+          "prev_rank": 1,
+          "move": 0,
+          "team_id": 9,
+          "name": "Lyubasik Titan's",
+          "abbrev": "LT",
+          "manager": "Roman",
+          "rating": 65.3,
+          "form": 65.7,
+          "season": 63.5,
+          "result": 66.7,
+          "week": 69.2,
+          "expected": "39.3-22.3-1.5",
+          "expected_pct": 63.5,
+          "actual": "41-20-2",
+          "luck": 2.0,
+          "cat_ranks": [
+            {
+              "key": "FG%",
+              "rank": 8
+            },
+            {
+              "key": "FT%",
+              "rank": 3
+            },
+            {
+              "key": "3PM",
+              "rank": 2
+            },
+            {
+              "key": "PTS",
+              "rank": 2
+            },
+            {
+              "key": "REB",
+              "rank": 7
+            },
+            {
+              "key": "AST",
+              "rank": 1
+            },
+            {
+              "key": "STL",
+              "rank": 4
+            },
+            {
+              "key": "BLK",
+              "rank": 4
+            },
+            {
+              "key": "TO",
+              "rank": 8
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "prev_rank": 3,
+          "move": 1,
+          "team_id": 1,
+          "name": "Far East Dynasty",
+          "abbrev": "FED",
+          "manager": "Leon",
+          "rating": 62.1,
+          "form": 62.3,
+          "season": 56.9,
+          "result": 69.8,
+          "week": 61.6,
+          "expected": "35.2-26.5-1.3",
+          "expected_pct": 56.9,
+          "actual": "44-19-0",
+          "luck": 8.2,
+          "cat_ranks": [
+            {
+              "key": "FG%",
+              "rank": 6
+            },
+            {
+              "key": "FT%",
+              "rank": 8
+            },
+            {
+              "key": "3PM",
+              "rank": 3
+            },
+            {
+              "key": "PTS",
+              "rank": 4
+            },
+            {
+              "key": "REB",
+              "rank": 2
+            },
+            {
+              "key": "AST",
+              "rank": 5
+            },
+            {
+              "key": "STL",
+              "rank": 1
+            },
+            {
+              "key": "BLK",
+              "rank": 10
+            },
+            {
+              "key": "TO",
+              "rank": 9
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "prev_rank": 4,
+          "move": 1,
+          "team_id": 8,
+          "name": "ChopLand",
+          "abbrev": "CHOP",
+          "manager": "Chop",
+          "rating": 60.7,
+          "form": 65.7,
+          "season": 52.7,
+          "result": 54.0,
+          "week": 68.7,
+          "expected": "32.6-29.2-1.2",
+          "expected_pct": 52.7,
+          "actual": "33-28-2",
+          "luck": 0.8,
+          "cat_ranks": [
+            {
+              "key": "FG%",
+              "rank": 6
+            },
+            {
+              "key": "FT%",
+              "rank": 11
+            },
+            {
+              "key": "3PM",
+              "rank": 9
+            },
+            {
+              "key": "PTS",
+              "rank": 5
+            },
+            {
+              "key": "REB",
+              "rank": 3
+            },
+            {
+              "key": "AST",
+              "rank": 4
+            },
+            {
+              "key": "STL",
+              "rank": 3
+            },
+            {
+              "key": "BLK",
+              "rank": 5
+            },
+            {
+              "key": "TO",
+              "rank": 7
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "prev_rank": 1,
+          "move": -3,
+          "team_id": 11,
+          "name": "LeBron's Loud Team",
+          "abbrev": "LLT",
+          "manager": "LeBron Sucks",
+          "rating": 58.6,
+          "form": 57.9,
+          "season": 59.4,
+          "result": 60.3,
+          "week": 54.0,
+          "expected": "36.9-25.1-1.0",
+          "expected_pct": 59.4,
+          "actual": "38-25-0",
+          "luck": 0.6,
+          "cat_ranks": [
+            {
+              "key": "FG%",
+              "rank": 5
+            },
+            {
+              "key": "FT%",
+              "rank": 5
+            },
+            {
+              "key": "3PM",
+              "rank": 1
+            },
+            {
+              "key": "PTS",
+              "rank": 3
+            },
+            {
+              "key": "REB",
+              "rank": 9
+            },
+            {
+              "key": "AST",
+              "rank": 2
+            },
+            {
+              "key": "STL",
+              "rank": 5
+            },
+            {
+              "key": "BLK",
+              "rank": 2
+            },
+            {
+              "key": "TO",
+              "rank": 11
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "prev_rank": 5,
+          "move": 0,
+          "team_id": 6,
+          "name": "Xz Cho's Exquisite Team",
+          "abbrev": "XET",
+          "manager": "Nikita",
+          "rating": 51.7,
+          "form": 49.7,
+          "season": 53.8,
+          "result": 56.3,
+          "week": 50.5,
+          "expected": "33.2-28.5-1.4",
+          "expected_pct": 53.8,
+          "actual": "35-27-1",
+          "luck": 1.6,
+          "cat_ranks": [
+            {
+              "key": "FG%",
+              "rank": 11
+            },
+            {
+              "key": "FT%",
+              "rank": 10
+            },
+            {
+              "key": "3PM",
+              "rank": 4
+            },
+            {
+              "key": "PTS",
+              "rank": 1
+            },
+            {
+              "key": "REB",
+              "rank": 5
+            },
+            {
+              "key": "AST",
+              "rank": 3
+            },
+            {
+              "key": "STL",
+              "rank": 2
+            },
+            {
+              "key": "BLK",
+              "rank": 7
+            },
+            {
+              "key": "TO",
+              "rank": 12
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "prev_rank": 8,
+          "move": 2,
+          "team_id": 3,
+          "name": "Captain Dredd's Pirates",
+          "abbrev": "DRED",
+          "manager": "Captain Dredd",
+          "rating": 49.1,
+          "form": 52.8,
+          "season": 46.0,
+          "result": 39.7,
+          "week": 58.6,
+          "expected": "28.3-33.4-1.4",
+          "expected_pct": 46.0,
+          "actual": "25-38-0",
+          "luck": -4.0,
+          "cat_ranks": [
+            {
+              "key": "FG%",
+              "rank": 3
+            },
+            {
+              "key": "FT%",
+              "rank": 9
+            },
+            {
+              "key": "3PM",
+              "rank": 12
+            },
+            {
+              "key": "PTS",
+              "rank": 12
+            },
+            {
+              "key": "REB",
+              "rank": 4
+            },
+            {
+              "key": "AST",
+              "rank": 12
+            },
+            {
+              "key": "STL",
+              "rank": 6
+            },
+            {
+              "key": "BLK",
+              "rank": 2
+            },
+            {
+              "key": "TO",
+              "rank": 3
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "prev_rank": 7,
+          "move": 0,
+          "team_id": 5,
+          "name": "Na ptich'ih pravah zdes'",
+          "abbrev": "DM",
+          "manager": "David",
+          "rating": 47.5,
+          "form": 46.0,
+          "season": 48.3,
+          "result": 52.4,
+          "week": 46.0,
+          "expected": "29.9-32.1-1.0",
+          "expected_pct": 48.3,
+          "actual": "33-30-0",
+          "luck": 2.6,
+          "cat_ranks": [
+            {
+              "key": "FG%",
+              "rank": 10
+            },
+            {
+              "key": "FT%",
+              "rank": 1
+            },
+            {
+              "key": "3PM",
+              "rank": 6
+            },
+            {
+              "key": "PTS",
+              "rank": 10
+            },
+            {
+              "key": "REB",
+              "rank": 11
+            },
+            {
+              "key": "AST",
+              "rank": 6
+            },
+            {
+              "key": "STL",
+              "rank": 7
+            },
+            {
+              "key": "BLK",
+              "rank": 9
+            },
+            {
+              "key": "TO",
+              "rank": 4
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "prev_rank": 6,
+          "move": -2,
+          "team_id": 12,
+          "name": "EV’s Supertuskers",
+          "abbrev": "LJ6",
+          "manager": "Egor",
+          "rating": 47.1,
+          "form": 44.2,
+          "season": 51.9,
+          "result": 50.8,
+          "week": 41.4,
+          "expected": "32.2-29.8-1.0",
+          "expected_pct": 51.9,
+          "actual": "32-31-0",
+          "luck": -0.7,
+          "cat_ranks": [
+            {
+              "key": "FG%",
+              "rank": 1
+            },
+            {
+              "key": "FT%",
+              "rank": 7
+            },
+            {
+              "key": "3PM",
+              "rank": 10
+            },
+            {
+              "key": "PTS",
+              "rank": 8
+            },
+            {
+              "key": "REB",
+              "rank": 8
+            },
+            {
+              "key": "AST",
+              "rank": 8
+            },
+            {
+              "key": "STL",
+              "rank": 10
+            },
+            {
+              "key": "BLK",
+              "rank": 1
+            },
+            {
+              "key": "TO",
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "prev_rank": 9,
+          "move": 0,
+          "team_id": 7,
+          "name": "ZeeBo Grit'n'Grind",
+          "abbrev": "ZBO",
+          "manager": "Max",
+          "rating": 43.8,
+          "form": 41.6,
+          "season": 48.3,
+          "result": 45.2,
+          "week": 43.4,
+          "expected": "29.6-31.7-1.6",
+          "expected_pct": 48.3,
+          "actual": "28-34-1",
+          "luck": -2.0,
+          "cat_ranks": [
+            {
+              "key": "FG%",
+              "rank": 2
+            },
+            {
+              "key": "FT%",
+              "rank": 12
+            },
+            {
+              "key": "3PM",
+              "rank": 8
+            },
+            {
+              "key": "PTS",
+              "rank": 6
+            },
+            {
+              "key": "REB",
+              "rank": 1
+            },
+            {
+              "key": "AST",
+              "rank": 11
+            },
+            {
+              "key": "STL",
+              "rank": 8
+            },
+            {
+              "key": "BLK",
+              "rank": 6
+            },
+            {
+              "key": "TO",
+              "rank": 5
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "prev_rank": 10,
+          "move": 0,
+          "team_id": 2,
+          "name": "Wiener Wurtschen",
+          "abbrev": "WWS",
+          "manager": "Artem",
+          "rating": 41.4,
+          "form": 43.4,
+          "season": 41.8,
+          "result": 32.5,
+          "week": 37.4,
+          "expected": "25.5-35.8-1.7",
+          "expected_pct": 41.8,
+          "actual": "20-42-1",
+          "luck": -5.8,
+          "cat_ranks": [
+            {
+              "key": "FG%",
+              "rank": 9
+            },
+            {
+              "key": "FT%",
+              "rank": 6
+            },
+            {
+              "key": "3PM",
+              "rank": 7
+            },
+            {
+              "key": "PTS",
+              "rank": 9
+            },
+            {
+              "key": "REB",
+              "rank": 6
+            },
+            {
+              "key": "AST",
+              "rank": 9
+            },
+            {
+              "key": "STL",
+              "rank": 9
+            },
+            {
+              "key": "BLK",
+              "rank": 8
+            },
+            {
+              "key": "TO",
+              "rank": 10
+            }
+          ]
+        },
+        {
+          "rank": 11,
+          "prev_rank": 12,
+          "move": 1,
+          "team_id": 10,
+          "name": "MogTeam",
+          "abbrev": "MOG",
+          "manager": "Kolya",
+          "rating": 36.4,
+          "form": 37.1,
+          "season": 37.6,
+          "result": 31.7,
+          "week": 42.9,
+          "expected": "23.4-39.0-0.6",
+          "expected_pct": 37.6,
+          "actual": "20-43-0",
+          "luck": -3.7,
+          "cat_ranks": [
+            {
+              "key": "FG%",
+              "rank": 4
+            },
+            {
+              "key": "FT%",
+              "rank": 2
+            },
+            {
+              "key": "3PM",
+              "rank": 11
+            },
+            {
+              "key": "PTS",
+              "rank": 11
+            },
+            {
+              "key": "REB",
+              "rank": 10
+            },
+            {
+              "key": "AST",
+              "rank": 10
+            },
+            {
+              "key": "STL",
+              "rank": 12
+            },
+            {
+              "key": "BLK",
+              "rank": 12
+            },
+            {
+              "key": "TO",
+              "rank": 2
+            }
+          ]
+        },
+        {
+          "rank": 12,
+          "prev_rank": 11,
+          "move": -1,
+          "team_id": 4,
+          "name": "African Camp",
+          "abbrev": "ACA",
+          "manager": "Stepan",
+          "rating": 36.2,
+          "form": 33.5,
+          "season": 40.0,
+          "result": 40.5,
+          "week": 26.3,
+          "expected": "24.5-37.1-1.5",
+          "expected_pct": 40.0,
+          "actual": "25-37-1",
+          "luck": 0.3,
+          "cat_ranks": [
+            {
+              "key": "FG%",
+              "rank": 12
+            },
+            {
+              "key": "FT%",
+              "rank": 4
+            },
+            {
+              "key": "3PM",
+              "rank": 5
+            },
+            {
+              "key": "PTS",
+              "rank": 7
+            },
+            {
+              "key": "REB",
+              "rank": 12
+            },
+            {
+              "key": "AST",
+              "rank": 7
+            },
+            {
+              "key": "STL",
+              "rank": 11
+            },
+            {
+              "key": "BLK",
+              "rank": 11
+            },
+            {
+              "key": "TO",
+              "rank": 5
+            }
+          ]
+        }
+      ]
     }
   ],
   "forecast": {
-    "period_id": 7,
-    "label": "Матчап 7",
-    "start": "2026-11-30",
-    "end": "2026-12-06",
+    "period_id": 8,
+    "label": "Матчап 8",
+    "start": "2026-12-07",
+    "end": "2026-12-13",
     "state": "current",
-    "based_on": 6,
+    "based_on": 7,
     "pairs": [
       {
         "home": {
-          "team_id": 8,
-          "name": "ChopLand",
-          "abbrev": "CHOP"
-        },
-        "away": {
           "team_id": 7,
           "name": "ZeeBo Grit'n'Grind",
           "abbrev": "ZBO"
-        },
-        "home_exp": 5.3,
-        "away_exp": 3.7,
-        "home_win": 73,
-        "tie": 0,
-        "away_win": 27,
-        "cats": [
-          {
-            "key": "FG%",
-            "home_pct": 39,
-            "home": ".476",
-            "away": ".487"
-          },
-          {
-            "key": "FT%",
-            "home_pct": 67,
-            "home": ".750",
-            "away": ".718"
-          },
-          {
-            "key": "3PM",
-            "home_pct": 49,
-            "home": "47",
-            "away": "48"
-          },
-          {
-            "key": "PTS",
-            "home_pct": 69,
-            "home": "540",
-            "away": "503"
-          },
-          {
-            "key": "REB",
-            "home_pct": 60,
-            "home": "207",
-            "away": "200"
-          },
-          {
-            "key": "AST",
-            "home_pct": 80,
-            "home": "131",
-            "away": "111"
-          },
-          {
-            "key": "STL",
-            "home_pct": 79,
-            "home": "38",
-            "away": "30"
-          },
-          {
-            "key": "BLK",
-            "home_pct": 56,
-            "home": "21",
-            "away": "20"
-          },
-          {
-            "key": "TO",
-            "home_pct": 34,
-            "home": "68",
-            "away": "62"
-          }
-        ]
-      },
-      {
-        "home": {
-          "team_id": 4,
-          "name": "African Camp",
-          "abbrev": "ACA"
         },
         "away": {
           "team_id": 11,
           "name": "LeBron's Loud Team",
           "abbrev": "LLT"
         },
-        "home_exp": 2.6,
-        "away_exp": 6.4,
-        "home_win": 6,
+        "home_exp": 3.5,
+        "away_exp": 5.5,
+        "home_win": 18,
         "tie": 0,
-        "away_win": 94,
+        "away_win": 82,
         "cats": [
           {
             "key": "FG%",
-            "home_pct": 19,
-            "home": ".433",
-            "away": ".467"
+            "home_pct": 61,
+            "home": ".489",
+            "away": ".478"
           },
           {
             "key": "FT%",
-            "home_pct": 53,
-            "home": ".818",
-            "away": ".813"
+            "home_pct": 9,
+            "home": ".724",
+            "away": ".812"
           },
           {
             "key": "3PM",
-            "home_pct": 21,
-            "home": "59",
-            "away": "72"
+            "home_pct": 7,
+            "home": "47",
+            "away": "70"
           },
           {
             "key": "PTS",
-            "home_pct": 17,
-            "home": "505",
-            "away": "574"
+            "home_pct": 21,
+            "home": "480",
+            "away": "549"
           },
           {
             "key": "REB",
-            "home_pct": 12,
-            "home": "139",
-            "away": "175"
+            "home_pct": 85,
+            "home": "192",
+            "away": "157"
           },
           {
             "key": "AST",
-            "home_pct": 31,
-            "home": "126",
-            "away": "138"
+            "home_pct": 11,
+            "home": "105",
+            "away": "134"
           },
           {
             "key": "STL",
-            "home_pct": 17,
-            "home": "26",
-            "away": "36"
+            "home_pct": 36,
+            "home": "28",
+            "away": "32"
           },
           {
             "key": "BLK",
-            "home_pct": 9,
-            "home": "16",
-            "away": "26"
+            "home_pct": 32,
+            "home": "19",
+            "away": "22"
           },
           {
             "key": "TO",
             "home_pct": 84,
-            "home": "63",
-            "away": "77"
+            "home": "57",
+            "away": "72"
           }
         ]
       },
       {
         "home": {
-          "team_id": 5,
-          "name": "Na ptich'ih pravah zdes'",
-          "abbrev": "DM"
-        },
-        "away": {
           "team_id": 10,
           "name": "MogTeam",
           "abbrev": "MOG"
         },
-        "home_exp": 5.8,
-        "away_exp": 3.2,
-        "home_win": 84,
-        "tie": 0,
-        "away_win": 16,
-        "cats": [
-          {
-            "key": "FG%",
-            "home_pct": 47,
-            "home": ".465",
-            "away": ".469"
-          },
-          {
-            "key": "FT%",
-            "home_pct": 48,
-            "home": ".830",
-            "away": ".832"
-          },
-          {
-            "key": "3PM",
-            "home_pct": 88,
-            "home": "59",
-            "away": "39"
-          },
-          {
-            "key": "PTS",
-            "home_pct": 65,
-            "home": "468",
-            "away": "439"
-          },
-          {
-            "key": "REB",
-            "home_pct": 49,
-            "home": "157",
-            "away": "158"
-          },
-          {
-            "key": "AST",
-            "home_pct": 88,
-            "home": "136",
-            "away": "109"
-          },
-          {
-            "key": "STL",
-            "home_pct": 70,
-            "home": "32",
-            "away": "26"
-          },
-          {
-            "key": "BLK",
-            "home_pct": 83,
-            "home": "17",
-            "away": "10"
-          },
-          {
-            "key": "TO",
-            "home_pct": 42,
-            "home": "57",
-            "away": "54"
-          }
-        ]
-      },
-      {
-        "home": {
-          "team_id": 9,
-          "name": "Lyubasik Titan's",
-          "abbrev": "LT"
-        },
         "away": {
-          "team_id": 6,
-          "name": "Xz Cho's Exquisite Team",
-          "abbrev": "XET"
+          "team_id": 8,
+          "name": "ChopLand",
+          "abbrev": "CHOP"
         },
-        "home_exp": 5.1,
-        "away_exp": 3.9,
-        "home_win": 67,
+        "home_exp": 2.9,
+        "away_exp": 6.1,
+        "home_win": 8,
         "tie": 0,
-        "away_win": 33,
+        "away_win": 92,
         "cats": [
           {
             "key": "FG%",
-            "home_pct": 54,
-            "home": ".461",
-            "away": ".457"
+            "home_pct": 37,
+            "home": ".465",
+            "away": ".478"
           },
           {
             "key": "FT%",
-            "home_pct": 69,
-            "home": ".814",
-            "away": ".778"
+            "home_pct": 89,
+            "home": ".826",
+            "away": ".745"
           },
           {
             "key": "3PM",
-            "home_pct": 62,
-            "home": "65",
-            "away": "60"
+            "home_pct": 37,
+            "home": "42",
+            "away": "47"
           },
           {
             "key": "PTS",
-            "home_pct": 37,
-            "home": "583",
-            "away": "608"
+            "home_pct": 14,
+            "home": "439",
+            "away": "532"
           },
           {
             "key": "REB",
-            "home_pct": 46,
-            "home": "182",
-            "away": "185"
+            "home_pct": 9,
+            "home": "153",
+            "away": "199"
           },
           {
             "key": "AST",
-            "home_pct": 69,
-            "home": "144",
+            "home_pct": 18,
+            "home": "111",
             "away": "132"
           },
           {
             "key": "STL",
-            "home_pct": 33,
-            "home": "34",
-            "away": "38"
+            "home_pct": 7,
+            "home": "24",
+            "away": "39"
           },
           {
             "key": "BLK",
-            "home_pct": 66,
-            "home": "23",
-            "away": "20"
+            "home_pct": 6,
+            "home": "10",
+            "away": "22"
           },
           {
             "key": "TO",
-            "home_pct": 73,
-            "home": "70",
-            "away": "79"
+            "home_pct": 75,
+            "home": "52",
+            "away": "63"
           }
         ]
       },
       {
         "home": {
-          "team_id": 2,
-          "name": "Wiener Wurtschen",
-          "abbrev": "WWS"
+          "team_id": 6,
+          "name": "Xz Cho's Exquisite Team",
+          "abbrev": "XET"
         },
         "away": {
+          "team_id": 4,
+          "name": "African Camp",
+          "abbrev": "ACA"
+        },
+        "home_exp": 5.8,
+        "away_exp": 3.2,
+        "home_win": 87,
+        "tie": 0,
+        "away_win": 13,
+        "cats": [
+          {
+            "key": "FG%",
+            "home_pct": 73,
+            "home": ".450",
+            "away": ".426"
+          },
+          {
+            "key": "FT%",
+            "home_pct": 32,
+            "home": ".782",
+            "away": ".813"
+          },
+          {
+            "key": "3PM",
+            "home_pct": 53,
+            "home": "57",
+            "away": "55"
+          },
+          {
+            "key": "PTS",
+            "home_pct": 90,
+            "home": "572",
+            "away": "466"
+          },
+          {
+            "key": "REB",
+            "home_pct": 95,
+            "home": "183",
+            "away": "128"
+          },
+          {
+            "key": "AST",
+            "home_pct": 77,
+            "home": "139",
+            "away": "121"
+          },
+          {
+            "key": "STL",
+            "home_pct": 82,
+            "home": "35",
+            "away": "26"
+          },
+          {
+            "key": "BLK",
+            "home_pct": 70,
+            "home": "19",
+            "away": "15"
+          },
+          {
+            "key": "TO",
+            "home_pct": 10,
+            "home": "77",
+            "away": "56"
+          }
+        ]
+      },
+      {
+        "home": {
           "team_id": 3,
           "name": "Captain Dredd's Pirates",
           "abbrev": "DRED"
         },
+        "away": {
+          "team_id": 5,
+          "name": "Na ptich'ih pravah zdes'",
+          "abbrev": "DM"
+        },
         "home_exp": 4.5,
         "away_exp": 4.5,
-        "home_win": 51,
+        "home_win": 49,
         "tie": 0,
-        "away_win": 49,
+        "away_win": 51,
         "cats": [
           {
             "key": "FG%",
-            "home_pct": 24,
-            "home": ".462",
-            "away": ".490"
+            "home_pct": 77,
+            "home": ".490",
+            "away": ".461"
           },
           {
             "key": "FT%",
-            "home_pct": 73,
-            "home": ".818",
-            "away": ".774"
+            "home_pct": 23,
+            "home": ".784",
+            "away": ".834"
           },
           {
             "key": "3PM",
-            "home_pct": 77,
-            "home": "52",
-            "away": "40"
+            "home_pct": 14,
+            "home": "38",
+            "away": "56"
           },
           {
             "key": "PTS",
-            "home_pct": 68,
-            "home": "504",
-            "away": "469"
+            "home_pct": 51,
+            "home": "456",
+            "away": "453"
           },
           {
             "key": "REB",
-            "home_pct": 37,
-            "home": "184",
-            "away": "194"
+            "home_pct": 88,
+            "home": "188",
+            "away": "149"
           },
           {
             "key": "AST",
-            "home_pct": 86,
-            "home": "116",
-            "away": "90"
+            "home_pct": 4,
+            "home": "89",
+            "away": "130"
           },
           {
             "key": "STL",
-            "home_pct": 43,
-            "home": "29",
+            "home_pct": 52,
+            "home": "32",
             "away": "31"
           },
           {
             "key": "BLK",
-            "home_pct": 31,
-            "home": "20",
-            "away": "23"
+            "home_pct": 82,
+            "home": "24",
+            "away": "17"
           },
           {
             "key": "TO",
-            "home_pct": 15,
-            "home": "70",
+            "home_pct": 56,
+            "home": "54",
             "away": "56"
+          }
+        ]
+      },
+      {
+        "home": {
+          "team_id": 1,
+          "name": "Far East Dynasty",
+          "abbrev": "FED"
+        },
+        "away": {
+          "team_id": 9,
+          "name": "Lyubasik Titan's",
+          "abbrev": "LT"
+        },
+        "home_exp": 4.2,
+        "away_exp": 4.8,
+        "home_win": 41,
+        "tie": 0,
+        "away_win": 59,
+        "cats": [
+          {
+            "key": "FG%",
+            "home_pct": 47,
+            "home": ".474",
+            "away": ".477"
+          },
+          {
+            "key": "FT%",
+            "home_pct": 46,
+            "home": ".806",
+            "away": ".813"
+          },
+          {
+            "key": "3PM",
+            "home_pct": 35,
+            "home": "56",
+            "away": "62"
+          },
+          {
+            "key": "PTS",
+            "home_pct": 40,
+            "home": "550",
+            "away": "571"
+          },
+          {
+            "key": "REB",
+            "home_pct": 72,
+            "home": "196",
+            "away": "177"
+          },
+          {
+            "key": "AST",
+            "home_pct": 38,
+            "home": "133",
+            "away": "140"
+          },
+          {
+            "key": "STL",
+            "home_pct": 60,
+            "home": "36",
+            "away": "33"
+          },
+          {
+            "key": "BLK",
+            "home_pct": 28,
+            "home": "17",
+            "away": "21"
+          },
+          {
+            "key": "TO",
+            "home_pct": 53,
+            "home": "67",
+            "away": "68"
           }
         ]
       },
@@ -4491,68 +5173,68 @@
           "abbrev": "LJ6"
         },
         "away": {
-          "team_id": 1,
-          "name": "Far East Dynasty",
-          "abbrev": "FED"
+          "team_id": 2,
+          "name": "Wiener Wurtschen",
+          "abbrev": "WWS"
         },
-        "home_exp": 3.8,
-        "away_exp": 5.2,
-        "home_win": 28,
+        "home_exp": 4.9,
+        "away_exp": 4.1,
+        "home_win": 61,
         "tie": 0,
-        "away_win": 72,
+        "away_win": 39,
         "cats": [
           {
             "key": "FG%",
-            "home_pct": 68,
-            "home": ".490",
-            "away": ".472"
+            "home_pct": 71,
+            "home": ".491",
+            "away": ".470"
           },
           {
             "key": "FT%",
-            "home_pct": 38,
-            "home": ".794",
-            "away": ".815"
+            "home_pct": 40,
+            "home": ".785",
+            "away": ".802"
           },
           {
             "key": "3PM",
-            "home_pct": 33,
-            "home": "47",
-            "away": "55"
+            "home_pct": 29,
+            "home": "43",
+            "away": "52"
           },
           {
             "key": "PTS",
-            "home_pct": 26,
-            "home": "494",
-            "away": "542"
+            "home_pct": 46,
+            "home": "471",
+            "away": "480"
           },
           {
             "key": "REB",
-            "home_pct": 14,
-            "home": "174",
-            "away": "205"
+            "home_pct": 52,
+            "home": "172",
+            "away": "170"
           },
           {
             "key": "AST",
-            "home_pct": 22,
-            "home": "119",
-            "away": "137"
+            "home_pct": 45,
+            "home": "111",
+            "away": "113"
           },
           {
             "key": "STL",
-            "home_pct": 16,
-            "home": "27",
-            "away": "37"
+            "home_pct": 42,
+            "home": "26",
+            "away": "28"
           },
           {
             "key": "BLK",
-            "home_pct": 89,
-            "home": "25",
-            "away": "16"
+            "home_pct": 79,
+            "home": "24",
+            "away": "18"
           },
           {
             "key": "TO",
-            "home_pct": 72,
-            "home": "60",
+            "home_pct": 84,
+            "home": "53",
             "away": "68"
           }
         ]
@@ -4562,89 +5244,89 @@
   "schedule": [
     {
       "rank": 1,
-      "team_id": 11,
-      "name": "LeBron's Loud Team",
-      "played": 49.1,
-      "played_n": 6,
-      "ahead": 47.5,
-      "ahead_n": 10,
-      "next": "ZeeBo Grit'n'Grind",
-      "ahead_rank": 11
-    },
-    {
-      "rank": 1,
       "team_id": 9,
       "name": "Lyubasik Titan's",
-      "played": 46.0,
-      "played_n": 6,
-      "ahead": 47.5,
-      "ahead_n": 10,
-      "next": "Far East Dynasty",
+      "played": 46.1,
+      "played_n": 7,
+      "ahead": 47.1,
+      "ahead_n": 9,
+      "next": "Wiener Wurtschen",
       "ahead_rank": 12
     },
     {
-      "rank": 3,
+      "rank": 2,
       "team_id": 1,
       "name": "Far East Dynasty",
-      "played": 44.8,
-      "played_n": 6,
-      "ahead": 49.5,
-      "ahead_n": 10,
-      "next": "Lyubasik Titan's",
-      "ahead_rank": 7
+      "played": 46.6,
+      "played_n": 7,
+      "ahead": 49.1,
+      "ahead_n": 9,
+      "next": "African Camp",
+      "ahead_rank": 8
+    },
+    {
+      "rank": 3,
+      "team_id": 8,
+      "name": "ChopLand",
+      "played": 48.8,
+      "played_n": 7,
+      "ahead": 49.8,
+      "ahead_n": 9,
+      "next": "Captain Dredd's Pirates",
+      "ahead_rank": 6
     },
     {
       "rank": 4,
-      "team_id": 8,
-      "name": "ChopLand",
-      "played": 51.6,
-      "played_n": 6,
-      "ahead": 49.5,
-      "ahead_n": 10,
-      "next": "MogTeam",
-      "ahead_rank": 8
+      "team_id": 11,
+      "name": "LeBron's Loud Team",
+      "played": 48.9,
+      "played_n": 7,
+      "ahead": 48.9,
+      "ahead_n": 9,
+      "next": "Xz Cho's Exquisite Team",
+      "ahead_rank": 9
     },
     {
       "rank": 5,
       "team_id": 6,
       "name": "Xz Cho's Exquisite Team",
-      "played": 45.7,
-      "played_n": 6,
-      "ahead": 49.7,
-      "ahead_n": 10,
-      "next": "African Camp",
-      "ahead_rank": 5
+      "played": 49.6,
+      "played_n": 7,
+      "ahead": 48.4,
+      "ahead_n": 9,
+      "next": "LeBron's Loud Team",
+      "ahead_rank": 11
     },
     {
       "rank": 6,
-      "team_id": 12,
-      "name": "EV’s Supertuskers",
-      "played": 51.6,
-      "played_n": 6,
+      "team_id": 3,
+      "name": "Captain Dredd's Pirates",
+      "played": 51.8,
+      "played_n": 7,
       "ahead": 49.7,
-      "ahead_n": 10,
-      "next": "Wiener Wurtschen",
-      "ahead_rank": 6
+      "ahead_n": 9,
+      "next": "ChopLand",
+      "ahead_rank": 7
     },
     {
       "rank": 7,
       "team_id": 5,
       "name": "Na ptich'ih pravah zdes'",
-      "played": 53.4,
-      "played_n": 6,
-      "ahead": 49.5,
-      "ahead_n": 10,
-      "next": "Captain Dredd's Pirates",
-      "ahead_rank": 9
+      "played": 50.7,
+      "played_n": 7,
+      "ahead": 50.6,
+      "ahead_n": 9,
+      "next": "EV’s Supertuskers",
+      "ahead_rank": 5
     },
     {
       "rank": 8,
-      "team_id": 3,
-      "name": "Captain Dredd's Pirates",
-      "played": 55.2,
-      "played_n": 6,
-      "ahead": 49.5,
-      "ahead_n": 10,
+      "team_id": 12,
+      "name": "EV’s Supertuskers",
+      "played": 52.4,
+      "played_n": 7,
+      "ahead": 48.8,
+      "ahead_n": 9,
       "next": "Na ptich'ih pravah zdes'",
       "ahead_rank": 10
     },
@@ -4652,117 +5334,48 @@
       "rank": 9,
       "team_id": 7,
       "name": "ZeeBo Grit'n'Grind",
-      "played": 51.1,
-      "played_n": 6,
-      "ahead": 51.3,
-      "ahead_n": 10,
-      "next": "LeBron's Loud Team",
-      "ahead_rank": 3
+      "played": 51.5,
+      "played_n": 7,
+      "ahead": 51.0,
+      "ahead_n": 9,
+      "next": "MogTeam",
+      "ahead_rank": 4
     },
     {
       "rank": 10,
       "team_id": 2,
       "name": "Wiener Wurtschen",
-      "played": 49.2,
-      "played_n": 6,
-      "ahead": 52.5,
-      "ahead_n": 10,
-      "next": "EV’s Supertuskers",
-      "ahead_rank": 1
+      "played": 50.2,
+      "played_n": 7,
+      "ahead": 52.6,
+      "ahead_n": 9,
+      "next": "Lyubasik Titan's",
+      "ahead_rank": 2
     },
     {
       "rank": 11,
-      "team_id": 4,
-      "name": "African Camp",
-      "played": 48.4,
-      "played_n": 6,
-      "ahead": 51.3,
-      "ahead_n": 10,
-      "next": "Xz Cho's Exquisite Team",
-      "ahead_rank": 4
+      "team_id": 10,
+      "name": "MogTeam",
+      "played": 51.8,
+      "played_n": 7,
+      "ahead": 52.7,
+      "ahead_n": 9,
+      "next": "ZeeBo Grit'n'Grind",
+      "ahead_rank": 1
     },
     {
       "rank": 12,
-      "team_id": 10,
-      "name": "MogTeam",
-      "played": 54.0,
-      "played_n": 6,
-      "ahead": 52.5,
-      "ahead_n": 10,
-      "next": "ChopLand",
-      "ahead_rank": 2
+      "team_id": 4,
+      "name": "African Camp",
+      "played": 51.6,
+      "played_n": 7,
+      "ahead": 51.3,
+      "ahead_n": 9,
+      "next": "Far East Dynasty",
+      "ahead_rank": 3
     }
   ],
   "profile": [
-    {
-      "rank": 1,
-      "team_id": 11,
-      "name": "LeBron's Loud Team",
-      "cells": [
-        {
-          "key": "FG%",
-          "value": ".465",
-          "raw": 0.4655,
-          "z": -0.2
-        },
-        {
-          "key": "FT%",
-          "value": ".815",
-          "raw": 0.815,
-          "z": 0.54
-        },
-        {
-          "key": "3PM",
-          "value": "72",
-          "raw": 72.3333,
-          "z": 1.85
-        },
-        {
-          "key": "PTS",
-          "value": "566",
-          "raw": 565.9722,
-          "z": 0.87
-        },
-        {
-          "key": "REB",
-          "value": "170",
-          "raw": 170.0,
-          "z": -0.54
-        },
-        {
-          "key": "AST",
-          "value": "138",
-          "raw": 138.3889,
-          "z": 0.95
-        },
-        {
-          "key": "STL",
-          "value": "36",
-          "raw": 35.6944,
-          "z": 0.74
-        },
-        {
-          "key": "BLK",
-          "value": "26",
-          "raw": 25.9167,
-          "z": 1.38
-        },
-        {
-          "key": "TO",
-          "value": "78",
-          "raw": 78.4444,
-          "z": -1.49
-        }
-      ],
-      "strong": [
-        "3PM",
-        "BLK",
-        "AST"
-      ],
-      "weak": [
-        "TO"
-      ]
-    },
     {
       "rank": 1,
       "team_id": 9,
@@ -4770,126 +5383,124 @@
       "cells": [
         {
           "key": "FG%",
-          "value": ".456",
-          "raw": 0.456,
-          "z": -0.92
+          "value": ".466",
+          "raw": 0.466,
+          "z": -0.22
         },
         {
           "key": "FT%",
-          "value": ".816",
-          "raw": 0.8161,
-          "z": 0.58
+          "value": ".815",
+          "raw": 0.815,
+          "z": 0.61
         },
         {
           "key": "3PM",
-          "value": "65",
-          "raw": 64.5833,
-          "z": 1.07
+          "value": "63",
+          "raw": 63.2143,
+          "z": 1.08
         },
         {
           "key": "PTS",
-          "value": "585",
-          "raw": 585.0556,
-          "z": 1.26
+          "value": "578",
+          "raw": 578.0476,
+          "z": 1.38
         },
         {
           "key": "REB",
-          "value": "182",
-          "raw": 182.1111,
-          "z": 0.06
+          "value": "179",
+          "raw": 179.0952,
+          "z": 0.13
         },
         {
           "key": "AST",
-          "value": "146",
-          "raw": 145.7222,
-          "z": 1.45
+          "value": "143",
+          "raw": 143.4762,
+          "z": 1.38
         },
         {
           "key": "STL",
-          "value": "35",
-          "raw": 34.5833,
-          "z": 0.48
+          "value": "34",
+          "raw": 34.2143,
+          "z": 0.58
         },
         {
           "key": "BLK",
-          "value": "23",
-          "raw": 22.8611,
-          "z": 0.68
+          "value": "22",
+          "raw": 21.7381,
+          "z": 0.58
         },
         {
           "key": "TO",
-          "value": "72",
-          "raw": 72.3056,
-          "z": -0.74
+          "value": "71",
+          "raw": 70.5476,
+          "z": -0.76
         }
       ],
       "strong": [
-        "AST",
         "PTS",
+        "AST",
         "3PM"
       ],
-      "weak": [
-        "FG%"
-      ]
+      "weak": []
     },
     {
-      "rank": 3,
+      "rank": 2,
       "team_id": 1,
       "name": "Far East Dynasty",
       "cells": [
         {
           "key": "FG%",
-          "value": ".473",
-          "raw": 0.4727,
-          "z": 0.37
+          "value": ".474",
+          "raw": 0.4738,
+          "z": 0.33
         },
         {
           "key": "FT%",
-          "value": ".810",
-          "raw": 0.8099,
-          "z": 0.38
+          "value": ".805",
+          "raw": 0.8053,
+          "z": 0.3
         },
         {
           "key": "3PM",
           "value": "59",
-          "raw": 58.5278,
-          "z": 0.47
+          "raw": 58.7381,
+          "z": 0.61
         },
         {
           "key": "PTS",
-          "value": "537",
-          "raw": 537.1667,
-          "z": 0.28
+          "value": "542",
+          "raw": 542.1429,
+          "z": 0.62
         },
         {
           "key": "REB",
-          "value": "209",
-          "raw": 208.9167,
-          "z": 1.39
+          "value": "204",
+          "raw": 203.5,
+          "z": 1.31
         },
         {
           "key": "AST",
-          "value": "136",
-          "raw": 135.5,
-          "z": 0.76
+          "value": "133",
+          "raw": 133.4286,
+          "z": 0.71
         },
         {
           "key": "STL",
-          "value": "37",
-          "raw": 36.75,
-          "z": 0.99
+          "value": "36",
+          "raw": 36.0714,
+          "z": 1.02
         },
         {
           "key": "BLK",
           "value": "15",
-          "raw": 14.6667,
-          "z": -1.22
+          "raw": 15.2857,
+          "z": -1.06
         },
         {
           "key": "TO",
-          "value": "70",
-          "raw": 69.75,
-          "z": -0.43
+          "value": "69",
+          "raw": 68.7857,
+          "z": -0.55
         }
       ],
       "strong": [
@@ -4901,63 +5512,63 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "team_id": 8,
       "name": "ChopLand",
       "cells": [
         {
           "key": "FG%",
-          "value": ".472",
-          "raw": 0.4715,
-          "z": 0.28
+          "value": ".473",
+          "raw": 0.4734,
+          "z": 0.3
         },
         {
           "key": "FT%",
-          "value": ".749",
-          "raw": 0.7494,
-          "z": -1.51
+          "value": ".747",
+          "raw": 0.7466,
+          "z": -1.59
         },
         {
           "key": "3PM",
-          "value": "44",
-          "raw": 44.3056,
-          "z": -0.95
+          "value": "45",
+          "raw": 44.8333,
+          "z": -0.86
         },
         {
           "key": "PTS",
-          "value": "534",
-          "raw": 534.1111,
-          "z": 0.22
+          "value": "530",
+          "raw": 530.2381,
+          "z": 0.37
         },
         {
           "key": "REB",
-          "value": "204",
-          "raw": 204.0278,
-          "z": 1.15
+          "value": "200",
+          "raw": 200.0238,
+          "z": 1.14
         },
         {
           "key": "AST",
           "value": "132",
-          "raw": 131.5278,
-          "z": 0.49
+          "raw": 132.3095,
+          "z": 0.63
         },
         {
           "key": "STL",
-          "value": "37",
-          "raw": 37.4722,
-          "z": 1.16
+          "value": "38",
+          "raw": 37.6905,
+          "z": 1.4
         },
         {
           "key": "BLK",
           "value": "21",
-          "raw": 20.75,
-          "z": 0.19
+          "raw": 21.0714,
+          "z": 0.41
         },
         {
           "key": "TO",
-          "value": "68",
-          "raw": 68.25,
-          "z": -0.24
+          "value": "65",
+          "raw": 65.3571,
+          "z": -0.13
         }
       ],
       "strong": [
@@ -4970,68 +5581,138 @@
       ]
     },
     {
+      "rank": 4,
+      "team_id": 11,
+      "name": "LeBron's Loud Team",
+      "cells": [
+        {
+          "key": "FG%",
+          "value": ".472",
+          "raw": 0.4716,
+          "z": 0.17
+        },
+        {
+          "key": "FT%",
+          "value": ".814",
+          "raw": 0.8143,
+          "z": 0.59
+        },
+        {
+          "key": "3PM",
+          "value": "71",
+          "raw": 71.0,
+          "z": 1.9
+        },
+        {
+          "key": "PTS",
+          "value": "553",
+          "raw": 552.9762,
+          "z": 0.85
+        },
+        {
+          "key": "REB",
+          "value": "161",
+          "raw": 160.5714,
+          "z": -0.76
+        },
+        {
+          "key": "AST",
+          "value": "136",
+          "raw": 136.3333,
+          "z": 0.9
+        },
+        {
+          "key": "STL",
+          "value": "34",
+          "raw": 33.5952,
+          "z": 0.43
+        },
+        {
+          "key": "BLK",
+          "value": "24",
+          "raw": 23.9286,
+          "z": 1.13
+        },
+        {
+          "key": "TO",
+          "value": "76",
+          "raw": 75.6667,
+          "z": -1.38
+        }
+      ],
+      "strong": [
+        "3PM",
+        "BLK",
+        "AST"
+      ],
+      "weak": [
+        "TO"
+      ]
+    },
+    {
       "rank": 5,
       "team_id": 6,
       "name": "Xz Cho's Exquisite Team",
       "cells": [
         {
           "key": "FG%",
-          "value": ".454",
-          "raw": 0.4542,
-          "z": -1.07
+          "value": ".451",
+          "raw": 0.4509,
+          "z": -1.3
         },
         {
           "key": "FT%",
-          "value": ".782",
-          "raw": 0.7822,
-          "z": -0.48
+          "value": ".784",
+          "raw": 0.7838,
+          "z": -0.39
         },
         {
           "key": "3PM",
-          "value": "60",
-          "raw": 59.7222,
-          "z": 0.59
+          "value": "58",
+          "raw": 57.9048,
+          "z": 0.52
         },
         {
           "key": "PTS",
-          "value": "623",
-          "raw": 622.9444,
-          "z": 2.03
+          "value": "601",
+          "raw": 600.5238,
+          "z": 1.85
         },
         {
           "key": "REB",
-          "value": "188",
-          "raw": 187.5833,
-          "z": 0.33
+          "value": "186",
+          "raw": 186.2143,
+          "z": 0.47
         },
         {
           "key": "AST",
-          "value": "131",
-          "raw": 131.0,
-          "z": 0.46
+          "value": "135",
+          "raw": 134.8571,
+          "z": 0.8
         },
         {
           "key": "STL",
-          "value": "38",
-          "raw": 38.4722,
-          "z": 1.4
+          "value": "37",
+          "raw": 36.5476,
+          "z": 1.13
         },
         {
           "key": "BLK",
-          "value": "21",
-          "raw": 20.6389,
-          "z": 0.16
+          "value": "20",
+          "raw": 19.8333,
+          "z": 0.09
         },
         {
           "key": "TO",
-          "value": "80",
-          "raw": 80.25,
-          "z": -1.71
+          "value": "79",
+          "raw": 78.9286,
+          "z": -1.77
         }
       ],
       "strong": [
         "PTS",
-        "STL"
+        "STL",
+        "AST"
       ],
       "weak": [
         "TO",
@@ -5040,71 +5721,73 @@
     },
     {
       "rank": 6,
-      "team_id": 12,
-      "name": "EV’s Supertuskers",
+      "team_id": 3,
+      "name": "Captain Dredd's Pirates",
       "cells": [
         {
           "key": "FG%",
-          "value": ".487",
-          "raw": 0.4873,
-          "z": 1.5
+          "value": ".483",
+          "raw": 0.483,
+          "z": 0.98
         },
         {
           "key": "FT%",
-          "value": ".799",
-          "raw": 0.7992,
-          "z": 0.05
+          "value": ".784",
+          "raw": 0.7842,
+          "z": -0.38
         },
         {
           "key": "3PM",
-          "value": "48",
-          "raw": 48.4722,
-          "z": -0.54
+          "value": "38",
+          "raw": 38.4048,
+          "z": -1.53
         },
         {
           "key": "PTS",
-          "value": "506",
-          "raw": 506.2222,
-          "z": -0.35
+          "value": "464",
+          "raw": 464.0,
+          "z": -1.03
         },
         {
           "key": "REB",
-          "value": "174",
-          "raw": 174.2778,
-          "z": -0.33
+          "value": "193",
+          "raw": 192.619,
+          "z": 0.78
         },
         {
           "key": "AST",
-          "value": "120",
-          "raw": 119.8333,
-          "z": -0.3
+          "value": "90",
+          "raw": 89.9286,
+          "z": -2.19
         },
         {
           "key": "STL",
-          "value": "27",
-          "raw": 27.4444,
-          "z": -1.21
+          "value": "33",
+          "raw": 32.7381,
+          "z": 0.23
         },
         {
           "key": "BLK",
-          "value": "25",
-          "raw": 25.0833,
-          "z": 1.19
+          "value": "23",
+          "raw": 23.0476,
+          "z": 0.91
         },
         {
           "key": "TO",
-          "value": "59",
-          "raw": 58.6389,
-          "z": 0.94
+          "value": "56",
+          "raw": 56.3571,
+          "z": 0.96
         }
       ],
       "strong": [
         "FG%",
-        "BLK",
-        "TO"
+        "TO",
+        "BLK"
       ],
       "weak": [
-        "STL"
+        "AST",
+        "3PM",
+        "PTS"
       ]
     },
     {
@@ -5114,57 +5797,57 @@
       "cells": [
         {
           "key": "FG%",
-          "value": ".465",
-          "raw": 0.4652,
-          "z": -0.21
+          "value": ".463",
+          "raw": 0.4629,
+          "z": -0.44
         },
         {
           "key": "FT%",
-          "value": ".839",
-          "raw": 0.8388,
-          "z": 1.29
+          "value": ".840",
+          "raw": 0.8401,
+          "z": 1.42
         },
         {
           "key": "3PM",
-          "value": "59",
-          "raw": 59.1667,
-          "z": 0.53
+          "value": "57",
+          "raw": 57.4286,
+          "z": 0.47
         },
         {
           "key": "PTS",
-          "value": "471",
-          "raw": 471.4722,
+          "value": "463",
+          "raw": 462.6905,
           "z": -1.06
         },
         {
           "key": "REB",
-          "value": "160",
-          "raw": 160.1389,
+          "value": "155",
+          "raw": 154.9762,
           "z": -1.03
         },
         {
           "key": "AST",
-          "value": "131",
-          "raw": 131.0278,
-          "z": 0.46
+          "value": "128",
+          "raw": 128.1667,
+          "z": 0.36
         },
         {
           "key": "STL",
-          "value": "33",
-          "raw": 32.6944,
-          "z": 0.03
+          "value": "32",
+          "raw": 32.4524,
+          "z": 0.16
         },
         {
           "key": "BLK",
           "value": "18",
-          "raw": 18.0,
-          "z": -0.45
+          "raw": 17.8571,
+          "z": -0.41
         },
         {
           "key": "TO",
-          "value": "58",
-          "raw": 57.7778,
-          "z": 1.04
+          "value": "57",
+          "raw": 57.381,
+          "z": 0.83
         }
       ],
       "strong": [
@@ -5178,72 +5861,71 @@
     },
     {
       "rank": 8,
-      "team_id": 3,
-      "name": "Captain Dredd's Pirates",
+      "team_id": 12,
+      "name": "EV’s Supertuskers",
       "cells": [
         {
           "key": "FG%",
-          "value": ".482",
-          "raw": 0.4817,
-          "z": 1.06
+          "value": ".488",
+          "raw": 0.4884,
+          "z": 1.36
         },
         {
           "key": "FT%",
-          "value": ".779",
-          "raw": 0.7789,
-          "z": -0.58
-        },
-        {
-          "key": "3PM",
-          "value": "39",
-          "raw": 39.1389,
-          "z": -1.47
-        },
-        {
-          "key": "PTS",
-          "value": "472",
-          "raw": 471.6667,
-          "z": -1.05
-        },
-        {
-          "key": "REB",
-          "value": "196",
-          "raw": 195.8889,
-          "z": 0.75
-        },
-        {
-          "key": "AST",
-          "value": "91",
-          "raw": 90.9167,
-          "z": -2.25
-        },
-        {
-          "key": "STL",
-          "value": "32",
-          "raw": 32.1944,
+          "value": ".793",
+          "raw": 0.7934,
           "z": -0.08
         },
         {
+          "key": "3PM",
+          "value": "46",
+          "raw": 45.8333,
+          "z": -0.75
+        },
+        {
+          "key": "PTS",
+          "value": "491",
+          "raw": 491.4762,
+          "z": -0.45
+        },
+        {
+          "key": "REB",
+          "value": "173",
+          "raw": 173.381,
+          "z": -0.14
+        },
+        {
+          "key": "AST",
+          "value": "115",
+          "raw": 115.0,
+          "z": -0.52
+        },
+        {
+          "key": "STL",
+          "value": "27",
+          "raw": 26.6667,
+          "z": -1.21
+        },
+        {
           "key": "BLK",
-          "value": "23",
-          "raw": 22.7222,
-          "z": 0.64
+          "value": "24",
+          "raw": 24.5,
+          "z": 1.28
         },
         {
           "key": "TO",
-          "value": "57",
-          "raw": 57.4167,
-          "z": 1.09
+          "value": "55",
+          "raw": 54.8333,
+          "z": 1.14
         }
       ],
       "strong": [
-        "TO",
-        "FG%"
+        "FG%",
+        "BLK",
+        "TO"
       ],
       "weak": [
-        "AST",
-        "3PM",
-        "PTS"
+        "STL"
       ]
     },
     {
@@ -5253,57 +5935,57 @@
       "cells": [
         {
           "key": "FG%",
-          "value": ".484",
-          "raw": 0.4839,
-          "z": 1.23
+          "value": ".485",
+          "raw": 0.4855,
+          "z": 1.16
         },
         {
           "key": "FT%",
-          "value": ".730",
-          "raw": 0.7304,
-          "z": -2.1
+          "value": ".732",
+          "raw": 0.7318,
+          "z": -2.06
         },
         {
           "key": "3PM",
           "value": "48",
-          "raw": 48.3056,
-          "z": -0.55
+          "raw": 47.5476,
+          "z": -0.57
         },
         {
           "key": "PTS",
-          "value": "511",
-          "raw": 510.6667,
-          "z": -0.26
+          "value": "497",
+          "raw": 496.5714,
+          "z": -0.34
         },
         {
           "key": "REB",
-          "value": "200",
-          "raw": 200.5,
-          "z": 0.97
+          "value": "196",
+          "raw": 196.2857,
+          "z": 0.96
         },
         {
           "key": "AST",
-          "value": "112",
-          "raw": 111.75,
-          "z": -0.84
+          "value": "109",
+          "raw": 108.6429,
+          "z": -0.94
         },
         {
           "key": "STL",
-          "value": "32",
-          "raw": 32.4722,
-          "z": -0.02
+          "value": "31",
+          "raw": 31.119,
+          "z": -0.16
         },
         {
           "key": "BLK",
-          "value": "22",
-          "raw": 21.5278,
-          "z": 0.37
+          "value": "21",
+          "raw": 20.5952,
+          "z": 0.29
         },
         {
           "key": "TO",
-          "value": "63",
-          "raw": 62.75,
-          "z": 0.43
+          "value": "60",
+          "raw": 59.7857,
+          "z": 0.54
         }
       ],
       "strong": [
@@ -5322,57 +6004,57 @@
       "cells": [
         {
           "key": "FG%",
-          "value": ".461",
-          "raw": 0.4609,
-          "z": -0.55
+          "value": ".466",
+          "raw": 0.4655,
+          "z": -0.26
         },
         {
           "key": "FT%",
-          "value": ".817",
-          "raw": 0.8167,
-          "z": 0.6
+          "value": ".808",
+          "raw": 0.808,
+          "z": 0.39
         },
         {
           "key": "3PM",
           "value": "50",
-          "raw": 50.1389,
-          "z": -0.37
+          "raw": 50.4048,
+          "z": -0.27
         },
         {
           "key": "PTS",
-          "value": "503",
-          "raw": 502.9722,
-          "z": -0.41
+          "value": "490",
+          "raw": 489.8333,
+          "z": -0.48
         },
         {
           "key": "REB",
-          "value": "186",
-          "raw": 185.6111,
-          "z": 0.24
+          "value": "178",
+          "raw": 177.8095,
+          "z": 0.07
         },
         {
           "key": "AST",
-          "value": "116",
-          "raw": 116.3889,
+          "value": "115",
+          "raw": 114.9048,
           "z": -0.53
         },
         {
           "key": "STL",
           "value": "29",
-          "raw": 29.4722,
-          "z": -0.73
+          "raw": 28.8333,
+          "z": -0.7
         },
         {
           "key": "BLK",
           "value": "19",
-          "raw": 19.3333,
-          "z": -0.14
+          "raw": 18.5714,
+          "z": -0.23
         },
         {
           "key": "TO",
-          "value": "70",
-          "raw": 70.4444,
-          "z": -0.51
+          "value": "69",
+          "raw": 69.2381,
+          "z": -0.6
         }
       ],
       "strong": [],
@@ -5380,129 +6062,62 @@
     },
     {
       "rank": 11,
-      "team_id": 4,
-      "name": "African Camp",
-      "cells": [
-        {
-          "key": "FG%",
-          "value": ".444",
-          "raw": 0.4442,
-          "z": -1.84
-        },
-        {
-          "key": "FT%",
-          "value": ".806",
-          "raw": 0.8063,
-          "z": 0.27
-        },
-        {
-          "key": "3PM",
-          "value": "60",
-          "raw": 59.6389,
-          "z": 0.58
-        },
-        {
-          "key": "PTS",
-          "value": "512",
-          "raw": 512.4722,
-          "z": -0.22
-        },
-        {
-          "key": "REB",
-          "value": "146",
-          "raw": 145.6667,
-          "z": -1.75
-        },
-        {
-          "key": "AST",
-          "value": "126",
-          "raw": 126.0833,
-          "z": 0.12
-        },
-        {
-          "key": "STL",
-          "value": "26",
-          "raw": 26.0278,
-          "z": -1.54
-        },
-        {
-          "key": "BLK",
-          "value": "17",
-          "raw": 16.9167,
-          "z": -0.7
-        },
-        {
-          "key": "TO",
-          "value": "62",
-          "raw": 61.9444,
-          "z": 0.53
-        }
-      ],
-      "strong": [],
-      "weak": [
-        "FG%",
-        "REB",
-        "STL"
-      ]
-    },
-    {
-      "rank": 12,
       "team_id": 10,
       "name": "MogTeam",
       "cells": [
         {
           "key": "FG%",
-          "value": ".473",
-          "raw": 0.4727,
-          "z": 0.36
+          "value": ".470",
+          "raw": 0.4702,
+          "z": 0.07
         },
         {
           "key": "FT%",
-          "value": ".828",
-          "raw": 0.8278,
-          "z": 0.94
+          "value": ".825",
+          "raw": 0.8248,
+          "z": 0.93
         },
         {
           "key": "3PM",
-          "value": "42",
-          "raw": 41.8333,
-          "z": -1.2
+          "value": "43",
+          "raw": 43.0,
+          "z": -1.05
         },
         {
           "key": "PTS",
-          "value": "458",
-          "raw": 458.2222,
-          "z": -1.33
+          "value": "455",
+          "raw": 455.1905,
+          "z": -1.21
         },
         {
           "key": "REB",
-          "value": "156",
-          "raw": 155.6111,
-          "z": -1.25
+          "value": "153",
+          "raw": 153.381,
+          "z": -1.11
         },
         {
           "key": "AST",
-          "value": "113",
-          "raw": 112.9722,
-          "z": -0.76
+          "value": "114",
+          "raw": 113.5476,
+          "z": -0.62
         },
         {
           "key": "STL",
-          "value": "27",
-          "raw": 27.3056,
-          "z": -1.24
+          "value": "26",
+          "raw": 25.8333,
+          "z": -1.41
         },
         {
           "key": "BLK",
           "value": "11",
-          "raw": 10.8889,
-          "z": -2.1
+          "raw": 11.0476,
+          "z": -2.14
         },
         {
           "key": "TO",
-          "value": "57",
-          "raw": 57.3333,
-          "z": 1.1
+          "value": "56",
+          "raw": 55.8571,
+          "z": 1.02
         }
       ],
       "strong": [
@@ -5511,93 +6126,117 @@
       ],
       "weak": [
         "BLK",
-        "PTS",
-        "REB"
+        "STL",
+        "PTS"
+      ]
+    },
+    {
+      "rank": 12,
+      "team_id": 4,
+      "name": "African Camp",
+      "cells": [
+        {
+          "key": "FG%",
+          "value": ".439",
+          "raw": 0.4389,
+          "z": -2.15
+        },
+        {
+          "key": "FT%",
+          "value": ".805",
+          "raw": 0.8048,
+          "z": 0.28
+        },
+        {
+          "key": "3PM",
+          "value": "58",
+          "raw": 57.5476,
+          "z": 0.48
+        },
+        {
+          "key": "PTS",
+          "value": "489",
+          "raw": 489.4048,
+          "z": -0.49
+        },
+        {
+          "key": "REB",
+          "value": "138",
+          "raw": 138.4286,
+          "z": -1.83
+        },
+        {
+          "key": "AST",
+          "value": "123",
+          "raw": 123.2143,
+          "z": 0.03
+        },
+        {
+          "key": "STL",
+          "value": "26",
+          "raw": 25.5952,
+          "z": -1.47
+        },
+        {
+          "key": "BLK",
+          "value": "16",
+          "raw": 16.0714,
+          "z": -0.86
+        },
+        {
+          "key": "TO",
+          "value": "59",
+          "raw": 58.5238,
+          "z": 0.69
+        }
+      ],
+      "strong": [],
+      "weak": [
+        "FG%",
+        "REB",
+        "STL"
       ]
     }
   ],
   "league_avg": [
     {
       "key": "FG%",
-      "value": ".468"
+      "value": ".469"
     },
     {
       "key": "FT%",
-      "value": ".798"
+      "value": ".796"
     },
     {
       "key": "3PM",
-      "value": "54"
+      "value": "53"
     },
     {
       "key": "PTS",
-      "value": "523"
+      "value": "513"
     },
     {
       "key": "REB",
-      "value": "181"
+      "value": "176"
     },
     {
       "key": "AST",
-      "value": "124"
+      "value": "123"
     },
     {
       "key": "STL",
-      "value": "33"
+      "value": "32"
     },
     {
       "key": "BLK",
-      "value": "20"
+      "value": "19"
     },
     {
       "key": "TO",
-      "value": "66"
+      "value": "64"
     }
   ],
   "trend": [
-    {
-      "team_id": 11,
-      "name": "LeBron's Loud Team",
-      "rank": 1,
-      "points": [
-        {
-          "period_id": 1,
-          "label": "Матчап 1",
-          "rating": 49.2,
-          "rank": 6
-        },
-        {
-          "period_id": 2,
-          "label": "Матчап 2",
-          "rating": 44.3,
-          "rank": 8
-        },
-        {
-          "period_id": 3,
-          "label": "Матчап 3",
-          "rating": 54.4,
-          "rank": 6
-        },
-        {
-          "period_id": 4,
-          "label": "Матчап 4",
-          "rating": 63.7,
-          "rank": 2
-        },
-        {
-          "period_id": 5,
-          "label": "Матчап 5",
-          "rating": 67.9,
-          "rank": 1
-        },
-        {
-          "period_id": 6,
-          "label": "Матчап 6",
-          "rating": 62.7,
-          "rank": 1
-        }
-      ]
-    },
     {
       "team_id": 9,
       "name": "Lyubasik Titan's",
@@ -5638,13 +6277,19 @@
           "label": "Матчап 6",
           "rating": 62.7,
           "rank": 1
+        },
+        {
+          "period_id": 7,
+          "label": "Матчап 7",
+          "rating": 65.3,
+          "rank": 1
         }
       ]
     },
     {
       "team_id": 1,
       "name": "Far East Dynasty",
-      "rank": 3,
+      "rank": 2,
       "points": [
         {
           "period_id": 1,
@@ -5681,13 +6326,19 @@
           "label": "Матчап 6",
           "rating": 60.8,
           "rank": 3
+        },
+        {
+          "period_id": 7,
+          "label": "Матчап 7",
+          "rating": 62.1,
+          "rank": 2
         }
       ]
     },
     {
       "team_id": 8,
       "name": "ChopLand",
-      "rank": 4,
+      "rank": 3,
       "points": [
         {
           "period_id": 1,
@@ -5723,6 +6374,61 @@
           "period_id": 6,
           "label": "Матчап 6",
           "rating": 57.0,
+          "rank": 4
+        },
+        {
+          "period_id": 7,
+          "label": "Матчап 7",
+          "rating": 60.7,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "team_id": 11,
+      "name": "LeBron's Loud Team",
+      "rank": 4,
+      "points": [
+        {
+          "period_id": 1,
+          "label": "Матчап 1",
+          "rating": 49.2,
+          "rank": 6
+        },
+        {
+          "period_id": 2,
+          "label": "Матчап 2",
+          "rating": 44.3,
+          "rank": 8
+        },
+        {
+          "period_id": 3,
+          "label": "Матчап 3",
+          "rating": 54.4,
+          "rank": 6
+        },
+        {
+          "period_id": 4,
+          "label": "Матчап 4",
+          "rating": 63.7,
+          "rank": 2
+        },
+        {
+          "period_id": 5,
+          "label": "Матчап 5",
+          "rating": 67.9,
+          "rank": 1
+        },
+        {
+          "period_id": 6,
+          "label": "Матчап 6",
+          "rating": 62.7,
+          "rank": 1
+        },
+        {
+          "period_id": 7,
+          "label": "Матчап 7",
+          "rating": 58.6,
           "rank": 4
         }
       ]
@@ -5767,48 +6473,60 @@
           "label": "Матчап 6",
           "rating": 52.9,
           "rank": 5
+        },
+        {
+          "period_id": 7,
+          "label": "Матчап 7",
+          "rating": 51.7,
+          "rank": 5
         }
       ]
     },
     {
-      "team_id": 12,
-      "name": "EV’s Supertuskers",
+      "team_id": 3,
+      "name": "Captain Dredd's Pirates",
       "rank": 6,
       "points": [
         {
           "period_id": 1,
           "label": "Матчап 1",
-          "rating": 62.8,
-          "rank": 2
+          "rating": 46.2,
+          "rank": 8
         },
         {
           "period_id": 2,
           "label": "Матчап 2",
-          "rating": 64.6,
-          "rank": 2
+          "rating": 42.3,
+          "rank": 10
         },
         {
           "period_id": 3,
           "label": "Матчап 3",
-          "rating": 59.1,
-          "rank": 2
+          "rating": 38.8,
+          "rank": 12
         },
         {
           "period_id": 4,
           "label": "Матчап 4",
-          "rating": 55.4,
-          "rank": 4
+          "rating": 43.5,
+          "rank": 10
         },
         {
           "period_id": 5,
           "label": "Матчап 5",
-          "rating": 51.2,
-          "rank": 6
+          "rating": 40.3,
+          "rank": 10
         },
         {
           "period_id": 6,
           "label": "Матчап 6",
-          "rating": 49.8,
+          "rating": 44.5,
+          "rank": 8
+        },
+        {
+          "period_id": 7,
+          "label": "Матчап 7",
+          "rating": 49.1,
           "rank": 6
         }
       ]
@@ -5853,48 +6571,60 @@
           "label": "Матчап 6",
           "rating": 48.0,
           "rank": 7
+        },
+        {
+          "period_id": 7,
+          "label": "Матчап 7",
+          "rating": 47.5,
+          "rank": 7
         }
       ]
     },
     {
-      "team_id": 3,
-      "name": "Captain Dredd's Pirates",
+      "team_id": 12,
+      "name": "EV’s Supertuskers",
       "rank": 8,
       "points": [
         {
           "period_id": 1,
           "label": "Матчап 1",
-          "rating": 46.2,
-          "rank": 8
+          "rating": 62.8,
+          "rank": 2
         },
         {
           "period_id": 2,
           "label": "Матчап 2",
-          "rating": 42.3,
-          "rank": 10
+          "rating": 64.6,
+          "rank": 2
         },
         {
           "period_id": 3,
           "label": "Матчап 3",
-          "rating": 38.8,
-          "rank": 12
+          "rating": 59.1,
+          "rank": 2
         },
         {
           "period_id": 4,
           "label": "Матчап 4",
-          "rating": 43.5,
-          "rank": 10
+          "rating": 55.4,
+          "rank": 4
         },
         {
           "period_id": 5,
           "label": "Матчап 5",
-          "rating": 40.3,
-          "rank": 10
+          "rating": 51.2,
+          "rank": 6
         },
         {
           "period_id": 6,
           "label": "Матчап 6",
-          "rating": 44.5,
+          "rating": 49.8,
+          "rank": 6
+        },
+        {
+          "period_id": 7,
+          "label": "Матчап 7",
+          "rating": 47.1,
           "rank": 8
         }
       ]
@@ -5939,6 +6669,12 @@
           "label": "Матчап 6",
           "rating": 44.2,
           "rank": 9
+        },
+        {
+          "period_id": 7,
+          "label": "Матчап 7",
+          "rating": 43.8,
+          "rank": 9
         }
       ]
     },
@@ -5982,13 +6718,68 @@
           "label": "Матчап 6",
           "rating": 42.6,
           "rank": 10
+        },
+        {
+          "period_id": 7,
+          "label": "Матчап 7",
+          "rating": 41.4,
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "team_id": 10,
+      "name": "MogTeam",
+      "rank": 11,
+      "points": [
+        {
+          "period_id": 1,
+          "label": "Матчап 1",
+          "rating": 35.1,
+          "rank": 12
+        },
+        {
+          "period_id": 2,
+          "label": "Матчап 2",
+          "rating": 35.4,
+          "rank": 12
+        },
+        {
+          "period_id": 3,
+          "label": "Матчап 3",
+          "rating": 39.6,
+          "rank": 10
+        },
+        {
+          "period_id": 4,
+          "label": "Матчап 4",
+          "rating": 38.0,
+          "rank": 11
+        },
+        {
+          "period_id": 5,
+          "label": "Матчап 5",
+          "rating": 34.4,
+          "rank": 12
+        },
+        {
+          "period_id": 6,
+          "label": "Матчап 6",
+          "rating": 32.3,
+          "rank": 12
+        },
+        {
+          "period_id": 7,
+          "label": "Матчап 7",
+          "rating": 36.4,
+          "rank": 11
         }
       ]
     },
     {
       "team_id": 4,
       "name": "African Camp",
-      "rank": 11,
+      "rank": 12,
       "points": [
         {
           "period_id": 1,
@@ -6025,48 +6816,11 @@
           "label": "Матчап 6",
           "rating": 42.4,
           "rank": 11
-        }
-      ]
-    },
-    {
-      "team_id": 10,
-      "name": "MogTeam",
-      "rank": 12,
-      "points": [
-        {
-          "period_id": 1,
-          "label": "Матчап 1",
-          "rating": 35.1,
-          "rank": 12
         },
         {
-          "period_id": 2,
-          "label": "Матчап 2",
-          "rating": 35.4,
-          "rank": 12
-        },
-        {
-          "period_id": 3,
-          "label": "Матчап 3",
-          "rating": 39.6,
-          "rank": 10
-        },
-        {
-          "period_id": 4,
-          "label": "Матчап 4",
-          "rating": 38.0,
-          "rank": 11
-        },
-        {
-          "period_id": 5,
-          "label": "Матчап 5",
-          "rating": 34.4,
-          "rank": 12
-        },
-        {
-          "period_id": 6,
-          "label": "Матчап 6",
-          "rating": 32.3,
+          "period_id": 7,
+          "label": "Матчап 7",
+          "rating": 36.2,
           "rank": 12
         }
       ]

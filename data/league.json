@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06T09:46:32Z",
+  "updated_at": "2026-12-07T10:09:11Z",
   "name": "Bird Rights Keeper League",
   "espn_name": "Bird Rights",
   "season": 2027,
   "season_label": "2026-27",
   "phase": "regular",
-  "current_period": 7,
+  "current_period": 8,
   "regular_periods": 16,
   "playoff_spots": 8,
   "team_count": 12,
