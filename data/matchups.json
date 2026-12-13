@@ -4287,9 +4287,9 @@
             },
             {
               "key": "REB",
-              "home": "43",
+              "home": "44",
               "away": "75",
-              "home_raw": 43.0,
+              "home_raw": 44.0,
               "away_raw": 75.0,
               "winner": "away"
             },
@@ -4415,9 +4415,9 @@
             },
             {
               "key": "TO",
-              "home": "36",
+              "home": "37",
               "away": "15",
-              "home_raw": 36.0,
+              "home_raw": 37.0,
               "away_raw": 15.0,
               "winner": "away"
             }
@@ -4504,9 +4504,9 @@
             {
               "key": "BLK",
               "home": "6",
-              "away": "5",
+              "away": "4",
               "home_raw": 6.0,
-              "away_raw": 5.0,
+              "away_raw": 4.0,
               "winner": "home"
             },
             {
@@ -4639,9 +4639,9 @@
           "cats": [
             {
               "key": "FG%",
-              "home": ".456",
+              "home": ".453",
               "away": ".462",
-              "home_raw": 0.45614035,
+              "home_raw": 0.45348837,
               "away_raw": 0.46206897,
               "winner": "away"
             },
