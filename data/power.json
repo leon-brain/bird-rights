@@ -4920,12 +4920,12 @@
           "name": "Far East Dynasty",
           "abbrev": "FED",
           "manager": "Leon",
-          "rating": 61.4,
-          "form": 61.5,
+          "rating": 61.2,
+          "form": 61.3,
           "season": 57.1,
           "result": 68.1,
-          "week": 59.1,
-          "expected": "40.4-30.1-1.5",
+          "week": 58.6,
+          "expected": "40.4-30.2-1.5",
           "expected_pct": 57.1,
           "actual": "49-23-0",
           "luck": 7.9,
@@ -5250,8 +5250,64 @@
         },
         {
           "rank": 9,
+          "prev_rank": 8,
+          "move": -1,
+          "team_id": 12,
+          "name": "EV’s Supertuskers",
+          "abbrev": "LJ6",
+          "manager": "Egor",
+          "rating": 42.8,
+          "form": 38.6,
+          "season": 49.6,
+          "result": 48.6,
+          "week": 33.8,
+          "expected": "35.1-35.6-1.3",
+          "expected_pct": 49.6,
+          "actual": "35-37-0",
+          "luck": -0.7,
+          "cat_ranks": [
+            {
+              "key": "FG%",
+              "rank": 3
+            },
+            {
+              "key": "FT%",
+              "rank": 8
+            },
+            {
+              "key": "3PM",
+              "rank": 10
+            },
+            {
+              "key": "PTS",
+              "rank": 6
+            },
+            {
+              "key": "REB",
+              "rank": 8
+            },
+            {
+              "key": "AST",
+              "rank": 9
+            },
+            {
+              "key": "STL",
+              "rank": 12
+            },
+            {
+              "key": "BLK",
+              "rank": 1
+            },
+            {
+              "key": "TO",
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "rank": 10,
           "prev_rank": 9,
-          "move": 0,
+          "move": -1,
           "team_id": 7,
           "name": "ZeeBo Grit'n'Grind",
           "abbrev": "ZBO",
@@ -5305,62 +5361,6 @@
           ]
         },
         {
-          "rank": 10,
-          "prev_rank": 8,
-          "move": -2,
-          "team_id": 12,
-          "name": "EV’s Supertuskers",
-          "abbrev": "LJ6",
-          "manager": "Egor",
-          "rating": 42.5,
-          "form": 38.0,
-          "season": 49.5,
-          "result": 48.6,
-          "week": 32.8,
-          "expected": "35.0-35.7-1.3",
-          "expected_pct": 49.5,
-          "actual": "35-37-0",
-          "luck": -0.6,
-          "cat_ranks": [
-            {
-              "key": "FG%",
-              "rank": 3
-            },
-            {
-              "key": "FT%",
-              "rank": 8
-            },
-            {
-              "key": "3PM",
-              "rank": 10
-            },
-            {
-              "key": "PTS",
-              "rank": 6
-            },
-            {
-              "key": "REB",
-              "rank": 8
-            },
-            {
-              "key": "AST",
-              "rank": 9
-            },
-            {
-              "key": "STL",
-              "rank": 12
-            },
-            {
-              "key": "BLK",
-              "rank": 1
-            },
-            {
-              "key": "TO",
-              "rank": 1
-            }
-          ]
-        },
-        {
           "rank": 11,
           "prev_rank": 11,
           "move": 0,
@@ -5368,12 +5368,12 @@
           "name": "MogTeam",
           "abbrev": "MOG",
           "manager": "Kolya",
-          "rating": 40.2,
-          "form": 42.5,
+          "rating": 40.0,
+          "form": 42.3,
           "season": 38.6,
           "result": 33.3,
-          "week": 46.0,
-          "expected": "27.5-43.8-0.7",
+          "week": 45.5,
+          "expected": "27.4-43.8-0.8",
           "expected_pct": 38.6,
           "actual": "24-48-0",
           "luck": -3.8,
@@ -5412,7 +5412,7 @@
             },
             {
               "key": "TO",
-              "rank": 3
+              "rank": 4
             }
           ]
         },
@@ -5788,9 +5788,9 @@
         },
         "home_exp": 4.6,
         "away_exp": 4.4,
-        "home_win": 55,
+        "home_win": 54,
         "tie": 0,
-        "away_win": 45,
+        "away_win": 46,
         "cats": [
           {
             "key": "FG%",
@@ -5842,7 +5842,7 @@
           },
           {
             "key": "TO",
-            "home_pct": 51,
+            "home_pct": 50,
             "home": "51",
             "away": "51"
           }
@@ -5930,7 +5930,7 @@
       "name": "Lyubasik Titan's",
       "played": 48.3,
       "played_n": 8,
-      "ahead": 45.3,
+      "ahead": 45.4,
       "ahead_n": 8,
       "next": "Na ptich'ih pravah zdes'",
       "ahead_rank": 12
@@ -5961,7 +5961,7 @@
       "rank": 4,
       "team_id": 8,
       "name": "ChopLand",
-      "played": 47.8,
+      "played": 47.7,
       "played_n": 8,
       "ahead": 51.3,
       "ahead_n": 8,
@@ -5985,16 +5985,16 @@
       "name": "Xz Cho's Exquisite Team",
       "played": 47.8,
       "played_n": 8,
-      "ahead": 51.3,
+      "ahead": 51.2,
       "ahead_n": 8,
       "next": "ZeeBo Grit'n'Grind",
-      "ahead_rank": 3
+      "ahead_rank": 4
     },
     {
       "rank": 7,
       "team_id": 5,
       "name": "Na ptich'ih pravah zdes'",
-      "played": 51.9,
+      "played": 51.8,
       "played_n": 8,
       "ahead": 50.1,
       "ahead_n": 8,
@@ -6014,25 +6014,25 @@
     },
     {
       "rank": 9,
-      "team_id": 7,
-      "name": "ZeeBo Grit'n'Grind",
-      "played": 51.6,
-      "played_n": 8,
-      "ahead": 50.2,
-      "ahead_n": 8,
-      "next": "Xz Cho's Exquisite Team",
-      "ahead_rank": 6
-    },
-    {
-      "rank": 10,
       "team_id": 12,
       "name": "EV’s Supertuskers",
-      "played": 51.4,
+      "played": 51.3,
       "played_n": 8,
       "ahead": 50.0,
       "ahead_n": 8,
       "next": "ChopLand",
       "ahead_rank": 8
+    },
+    {
+      "rank": 10,
+      "team_id": 7,
+      "name": "ZeeBo Grit'n'Grind",
+      "played": 51.7,
+      "played_n": 8,
+      "ahead": 50.2,
+      "ahead_n": 8,
+      "next": "Xz Cho's Exquisite Team",
+      "ahead_rank": 6
     },
     {
       "rank": 11,
@@ -6054,7 +6054,7 @@
       "ahead": 51.3,
       "ahead_n": 8,
       "next": "Wiener Wurtschen",
-      "ahead_rank": 4
+      "ahead_rank": 3
     }
   ],
   "profile": [
@@ -6115,7 +6115,7 @@
           "key": "TO",
           "value": "66",
           "raw": 66.4792,
-          "z": -0.57
+          "z": -0.56
         }
       ],
       "strong": [
@@ -6182,7 +6182,7 @@
           "key": "TO",
           "value": "74",
           "raw": 74.0833,
-          "z": -1.5
+          "z": -1.49
         }
       ],
       "strong": [
@@ -6319,7 +6319,7 @@
           "key": "TO",
           "value": "64",
           "raw": 64.4375,
-          "z": -0.32
+          "z": -0.31
         }
       ],
       "strong": [
@@ -6387,7 +6387,7 @@
           "key": "TO",
           "value": "54",
           "raw": 54.3125,
-          "z": 0.93
+          "z": 0.92
         }
       ],
       "strong": [
@@ -6596,8 +6596,8 @@
         {
           "key": "TO",
           "value": "67",
-          "raw": 66.9583,
-          "z": -0.62
+          "raw": 67.0833,
+          "z": -0.64
         }
       ],
       "strong": [],
@@ -6605,6 +6605,76 @@
     },
     {
       "rank": 9,
+      "team_id": 12,
+      "name": "EV’s Supertuskers",
+      "cells": [
+        {
+          "key": "FG%",
+          "value": ".484",
+          "raw": 0.4836,
+          "z": 1.04
+        },
+        {
+          "key": "FT%",
+          "value": ".794",
+          "raw": 0.7942,
+          "z": -0.07
+        },
+        {
+          "key": "3PM",
+          "value": "44",
+          "raw": 43.7292,
+          "z": -0.81
+        },
+        {
+          "key": "PTS",
+          "value": "471",
+          "raw": 471.1667,
+          "z": -0.46
+        },
+        {
+          "key": "REB",
+          "value": "164",
+          "raw": 163.9583,
+          "z": -0.25
+        },
+        {
+          "key": "AST",
+          "value": "109",
+          "raw": 109.375,
+          "z": -0.63
+        },
+        {
+          "key": "STL",
+          "value": "25",
+          "raw": 25.3333,
+          "z": -1.29
+        },
+        {
+          "key": "BLK",
+          "value": "24",
+          "raw": 23.8125,
+          "z": 1.28
+        },
+        {
+          "key": "TO",
+          "value": "54",
+          "raw": 53.6042,
+          "z": 1.01
+        }
+      ],
+      "strong": [
+        "BLK",
+        "FG%",
+        "TO"
+      ],
+      "weak": [
+        "STL",
+        "3PM"
+      ]
+    },
+    {
+      "rank": 10,
       "team_id": 7,
       "name": "ZeeBo Grit'n'Grind",
       "cells": [
@@ -6669,76 +6739,6 @@
       "weak": [
         "FT%",
         "AST"
-      ]
-    },
-    {
-      "rank": 10,
-      "team_id": 12,
-      "name": "EV’s Supertuskers",
-      "cells": [
-        {
-          "key": "FG%",
-          "value": ".484",
-          "raw": 0.4836,
-          "z": 1.04
-        },
-        {
-          "key": "FT%",
-          "value": ".794",
-          "raw": 0.7942,
-          "z": -0.07
-        },
-        {
-          "key": "3PM",
-          "value": "44",
-          "raw": 43.7292,
-          "z": -0.81
-        },
-        {
-          "key": "PTS",
-          "value": "471",
-          "raw": 471.1667,
-          "z": -0.46
-        },
-        {
-          "key": "REB",
-          "value": "164",
-          "raw": 163.9583,
-          "z": -0.25
-        },
-        {
-          "key": "AST",
-          "value": "109",
-          "raw": 109.375,
-          "z": -0.63
-        },
-        {
-          "key": "STL",
-          "value": "25",
-          "raw": 25.3333,
-          "z": -1.29
-        },
-        {
-          "key": "BLK",
-          "value": "24",
-          "raw": 23.8125,
-          "z": 1.28
-        },
-        {
-          "key": "TO",
-          "value": "54",
-          "raw": 53.7292,
-          "z": 1.0
-        }
-      ],
-      "strong": [
-        "BLK",
-        "FG%",
-        "TO"
-      ],
-      "weak": [
-        "STL",
-        "3PM"
       ]
     },
     {
@@ -7080,7 +7080,7 @@
         {
           "period_id": 8,
           "label": "Матчап 8",
-          "rating": 61.4,
+          "rating": 61.2,
           "rank": 3
         }
       ]
@@ -7361,9 +7361,64 @@
       ]
     },
     {
+      "team_id": 12,
+      "name": "EV’s Supertuskers",
+      "rank": 9,
+      "points": [
+        {
+          "period_id": 1,
+          "label": "Матчап 1",
+          "rating": 62.8,
+          "rank": 2
+        },
+        {
+          "period_id": 2,
+          "label": "Матчап 2",
+          "rating": 64.6,
+          "rank": 2
+        },
+        {
+          "period_id": 3,
+          "label": "Матчап 3",
+          "rating": 59.1,
+          "rank": 2
+        },
+        {
+          "period_id": 4,
+          "label": "Матчап 4",
+          "rating": 55.4,
+          "rank": 4
+        },
+        {
+          "period_id": 5,
+          "label": "Матчап 5",
+          "rating": 51.2,
+          "rank": 6
+        },
+        {
+          "period_id": 6,
+          "label": "Матчап 6",
+          "rating": 49.8,
+          "rank": 6
+        },
+        {
+          "period_id": 7,
+          "label": "Матчап 7",
+          "rating": 47.1,
+          "rank": 8
+        },
+        {
+          "period_id": 8,
+          "label": "Матчап 8",
+          "rating": 42.8,
+          "rank": 9
+        }
+      ]
+    },
+    {
       "team_id": 7,
       "name": "ZeeBo Grit'n'Grind",
-      "rank": 9,
+      "rank": 10,
       "points": [
         {
           "period_id": 1,
@@ -7411,61 +7466,6 @@
           "period_id": 8,
           "label": "Матчап 8",
           "rating": 42.8,
-          "rank": 9
-        }
-      ]
-    },
-    {
-      "team_id": 12,
-      "name": "EV’s Supertuskers",
-      "rank": 10,
-      "points": [
-        {
-          "period_id": 1,
-          "label": "Матчап 1",
-          "rating": 62.8,
-          "rank": 2
-        },
-        {
-          "period_id": 2,
-          "label": "Матчап 2",
-          "rating": 64.6,
-          "rank": 2
-        },
-        {
-          "period_id": 3,
-          "label": "Матчап 3",
-          "rating": 59.1,
-          "rank": 2
-        },
-        {
-          "period_id": 4,
-          "label": "Матчап 4",
-          "rating": 55.4,
-          "rank": 4
-        },
-        {
-          "period_id": 5,
-          "label": "Матчап 5",
-          "rating": 51.2,
-          "rank": 6
-        },
-        {
-          "period_id": 6,
-          "label": "Матчап 6",
-          "rating": 49.8,
-          "rank": 6
-        },
-        {
-          "period_id": 7,
-          "label": "Матчап 7",
-          "rating": 47.1,
-          "rank": 8
-        },
-        {
-          "period_id": 8,
-          "label": "Матчап 8",
-          "rating": 42.5,
           "rank": 10
         }
       ]
@@ -7520,7 +7520,7 @@
         {
           "period_id": 8,
           "label": "Матчап 8",
-          "rating": 40.2,
+          "rating": 40.0,
           "rank": 11
         }
       ]
