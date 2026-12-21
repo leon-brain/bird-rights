@@ -7,12 +7,12 @@
       "abbrev": "FED",
       "manager": "Leon",
       "rank": 1,
-      "wins": 49,
-      "losses": 23,
+      "wins": 55,
+      "losses": 26,
       "ties": 0,
-      "pct": ".681",
+      "pct": ".679",
       "matchups": {
-        "w": 8,
+        "w": 9,
         "l": 0,
         "t": 0
       },
@@ -24,30 +24,13 @@
       "abbrev": "LT",
       "manager": "Roman",
       "rank": 2,
-      "wins": 45,
-      "losses": 25,
-      "ties": 2,
-      "pct": ".639",
-      "matchups": {
-        "w": 7,
-        "l": 1,
-        "t": 0
-      },
-      "in_playoff_zone": true
-    },
-    {
-      "id": 11,
-      "name": "LeBron's Loud Team",
-      "abbrev": "LLT",
-      "manager": "LeBron Sucks",
-      "rank": 3,
-      "wins": 45,
+      "wins": 52,
       "losses": 27,
-      "ties": 0,
-      "pct": ".625",
+      "ties": 2,
+      "pct": ".654",
       "matchups": {
-        "w": 5,
-        "l": 3,
+        "w": 8,
+        "l": 1,
         "t": 0
       },
       "in_playoff_zone": true
@@ -57,14 +40,31 @@
       "name": "Xz Cho's Exquisite Team",
       "abbrev": "XET",
       "manager": "Nikita",
-      "rank": 4,
-      "wins": 42,
-      "losses": 29,
+      "rank": 3,
+      "wins": 48,
+      "losses": 32,
       "ties": 1,
-      "pct": ".590",
+      "pct": ".599",
       "matchups": {
-        "w": 6,
+        "w": 7,
         "l": 2,
+        "t": 0
+      },
+      "in_playoff_zone": true
+    },
+    {
+      "id": 11,
+      "name": "LeBron's Loud Team",
+      "abbrev": "LLT",
+      "manager": "LeBron Sucks",
+      "rank": 4,
+      "wins": 48,
+      "losses": 33,
+      "ties": 0,
+      "pct": ".593",
+      "matchups": {
+        "w": 5,
+        "l": 4,
         "t": 0
       },
       "in_playoff_zone": true
@@ -75,31 +75,14 @@
       "abbrev": "CHOP",
       "manager": "Chop",
       "rank": 5,
-      "wins": 38,
-      "losses": 32,
+      "wins": 44,
+      "losses": 35,
       "ties": 2,
-      "pct": ".542",
+      "pct": ".556",
       "matchups": {
-        "w": 5,
+        "w": 6,
         "l": 2,
         "t": 1
-      },
-      "in_playoff_zone": true
-    },
-    {
-      "id": 5,
-      "name": "Na ptich'ih pravah zdes'",
-      "abbrev": "DM",
-      "manager": "David",
-      "rank": 6,
-      "wins": 37,
-      "losses": 35,
-      "ties": 0,
-      "pct": ".514",
-      "matchups": {
-        "w": 4,
-        "l": 4,
-        "t": 0
       },
       "in_playoff_zone": true
     },
@@ -108,31 +91,31 @@
       "name": "EV’s Supertuskers",
       "abbrev": "LJ6",
       "manager": "Egor",
-      "rank": 7,
-      "wins": 35,
-      "losses": 37,
+      "rank": 6,
+      "wins": 41,
+      "losses": 40,
       "ties": 0,
-      "pct": ".486",
+      "pct": ".506",
       "matchups": {
-        "w": 3,
+        "w": 4,
         "l": 5,
         "t": 0
       },
       "in_playoff_zone": true
     },
     {
-      "id": 7,
-      "name": "ZeeBo Grit'n'Grind",
-      "abbrev": "ZBO",
-      "manager": "Max",
-      "rank": 8,
-      "wins": 30,
+      "id": 5,
+      "name": "Na ptich'ih pravah zdes'",
+      "abbrev": "DM",
+      "manager": "David",
+      "rank": 7,
+      "wins": 40,
       "losses": 41,
-      "ties": 1,
-      "pct": ".424",
+      "ties": 0,
+      "pct": ".494",
       "matchups": {
-        "w": 2,
-        "l": 6,
+        "w": 4,
+        "l": 5,
         "t": 0
       },
       "in_playoff_zone": true
@@ -142,48 +125,31 @@
       "name": "Captain Dredd's Pirates",
       "abbrev": "DRED",
       "manager": "Captain Dredd",
-      "rank": 9,
-      "wins": 30,
-      "losses": 42,
+      "rank": 8,
+      "wins": 33,
+      "losses": 48,
       "ties": 0,
-      "pct": ".417",
+      "pct": ".407",
       "matchups": {
         "w": 3,
-        "l": 5,
+        "l": 6,
         "t": 0
       },
-      "in_playoff_zone": false
+      "in_playoff_zone": true
     },
     {
-      "id": 4,
-      "name": "African Camp",
-      "abbrev": "ACA",
-      "manager": "Stepan",
-      "rank": 10,
-      "wins": 27,
-      "losses": 44,
+      "id": 7,
+      "name": "ZeeBo Grit'n'Grind",
+      "abbrev": "ZBO",
+      "manager": "Max",
+      "rank": 9,
+      "wins": 32,
+      "losses": 48,
       "ties": 1,
-      "pct": ".382",
-      "matchups": {
-        "w": 1,
-        "l": 6,
-        "t": 1
-      },
-      "in_playoff_zone": false
-    },
-    {
-      "id": 2,
-      "name": "Wiener Wurtschen",
-      "abbrev": "WWS",
-      "manager": "Artem",
-      "rank": 11,
-      "wins": 26,
-      "losses": 45,
-      "ties": 1,
-      "pct": ".368",
+      "pct": ".401",
       "matchups": {
         "w": 2,
-        "l": 6,
+        "l": 7,
         "t": 0
       },
       "in_playoff_zone": false
@@ -193,13 +159,47 @@
       "name": "MogTeam",
       "abbrev": "MOG",
       "manager": "Kolya",
-      "rank": 12,
-      "wins": 24,
-      "losses": 48,
+      "rank": 10,
+      "wins": 31,
+      "losses": 50,
       "ties": 0,
-      "pct": ".333",
+      "pct": ".383",
+      "matchups": {
+        "w": 2,
+        "l": 7,
+        "t": 0
+      },
+      "in_playoff_zone": false
+    },
+    {
+      "id": 4,
+      "name": "African Camp",
+      "abbrev": "ACA",
+      "manager": "Stepan",
+      "rank": 11,
+      "wins": 30,
+      "losses": 50,
+      "ties": 1,
+      "pct": ".377",
       "matchups": {
         "w": 1,
+        "l": 7,
+        "t": 1
+      },
+      "in_playoff_zone": false
+    },
+    {
+      "id": 2,
+      "name": "Wiener Wurtschen",
+      "abbrev": "WWS",
+      "manager": "Artem",
+      "rank": 12,
+      "wins": 28,
+      "losses": 52,
+      "ties": 1,
+      "pct": ".352",
+      "matchups": {
+        "w": 2,
         "l": 7,
         "t": 0
       },
