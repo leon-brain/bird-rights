@@ -5546,12 +5546,12 @@
           "name": "Far East Dynasty",
           "abbrev": "FED",
           "manager": "Leon",
-          "rating": 57.0,
-          "form": 54.5,
+          "rating": 56.8,
+          "form": 54.3,
           "season": 56.2,
           "result": 67.9,
-          "week": 49.5,
-          "expected": "44.7-34.6-1.6",
+          "week": 49.0,
+          "expected": "44.6-34.6-1.7",
           "expected_pct": 56.2,
           "actual": "55-26-0",
           "luck": 9.5,
@@ -5614,7 +5614,7 @@
           "cat_ranks": [
             {
               "key": "FG%",
-              "rank": 5
+              "rank": 6
             },
             {
               "key": "FT%",
@@ -5658,15 +5658,15 @@
           "name": "Lyubasik Titan's",
           "abbrev": "LT",
           "manager": "Roman",
-          "rating": 55.0,
-          "form": 50.3,
-          "season": 60.1,
+          "rating": 55.4,
+          "form": 50.8,
+          "season": 60.2,
           "result": 65.4,
-          "week": 39.9,
-          "expected": "47.9-31.5-1.5",
-          "expected_pct": 60.1,
+          "week": 40.9,
+          "expected": "48.0-31.5-1.5",
+          "expected_pct": 60.2,
           "actual": "52-27-2",
-          "luck": 4.3,
+          "luck": 4.2,
           "cat_ranks": [
             {
               "key": "FG%",
@@ -5714,13 +5714,13 @@
           "name": "Captain Dredd's Pirates",
           "abbrev": "DRED",
           "manager": "Captain Dredd",
-          "rating": 54.8,
-          "form": 60.6,
-          "season": 49.2,
+          "rating": 54.9,
+          "form": 60.9,
+          "season": 49.3,
           "result": 40.7,
-          "week": 62.6,
-          "expected": "39.1-40.4-1.5",
-          "expected_pct": 49.2,
+          "week": 63.1,
+          "expected": "39.1-40.3-1.6",
+          "expected_pct": 49.3,
           "actual": "33-48-0",
           "luck": -6.9,
           "cat_ranks": [
@@ -5758,7 +5758,7 @@
             },
             {
               "key": "TO",
-              "rank": 4
+              "rank": 3
             }
           ]
         },
@@ -5938,15 +5938,15 @@
           "name": "MogTeam",
           "abbrev": "MOG",
           "manager": "Kolya",
-          "rating": 48.2,
-          "form": 53.6,
-          "season": 41.2,
+          "rating": 47.9,
+          "form": 53.1,
+          "season": 41.1,
           "result": 38.3,
-          "week": 62.6,
-          "expected": "33.0-47.2-0.8",
-          "expected_pct": 41.2,
+          "week": 61.6,
+          "expected": "32.9-47.3-0.8",
+          "expected_pct": 41.1,
           "actual": "31-50-0",
-          "luck": -2.4,
+          "luck": -2.3,
           "cat_ranks": [
             {
               "key": "FG%",
@@ -6259,7 +6259,7 @@
             "key": "FG%",
             "home_pct": 67,
             "home": ".488",
-            "away": ".472"
+            "away": ".471"
           },
           {
             "key": "FT%",
@@ -6372,13 +6372,13 @@
           },
           {
             "key": "BLK",
-            "home_pct": 18,
+            "home_pct": 19,
             "home": "16",
             "away": "23"
           },
           {
             "key": "TO",
-            "home_pct": 69,
+            "home_pct": 68,
             "home": "63",
             "away": "72"
           }
@@ -6610,7 +6610,7 @@
       "rank": 1,
       "team_id": 8,
       "name": "ChopLand",
-      "played": 48.2,
+      "played": 48.1,
       "played_n": 9,
       "ahead": 49.1,
       "ahead_n": 7,
@@ -6623,7 +6623,7 @@
       "name": "Far East Dynasty",
       "played": 48.4,
       "played_n": 9,
-      "ahead": 49.7,
+      "ahead": 49.6,
       "ahead_n": 7,
       "next": "Xz Cho's Exquisite Team",
       "ahead_rank": 8
@@ -6634,7 +6634,7 @@
       "name": "LeBron's Loud Team",
       "played": 49.9,
       "played_n": 9,
-      "ahead": 51.6,
+      "ahead": 51.5,
       "ahead_n": 7,
       "next": "Wiener Wurtschen",
       "ahead_rank": 1
@@ -6643,7 +6643,7 @@
       "rank": 4,
       "team_id": 9,
       "name": "Lyubasik Titan's",
-      "played": 48.1,
+      "played": 48.0,
       "played_n": 9,
       "ahead": 48.9,
       "ahead_n": 7,
@@ -6667,16 +6667,16 @@
       "name": "Xz Cho's Exquisite Team",
       "played": 50.0,
       "played_n": 9,
-      "ahead": 50.3,
+      "ahead": 50.2,
       "ahead_n": 7,
       "next": "Far East Dynasty",
-      "ahead_rank": 6
+      "ahead_rank": 7
     },
     {
       "rank": 7,
       "team_id": 5,
       "name": "Na ptich'ih pravah zdes'",
-      "played": 51.0,
+      "played": 50.9,
       "played_n": 9,
       "ahead": 47.8,
       "ahead_n": 7,
@@ -6687,12 +6687,12 @@
       "rank": 8,
       "team_id": 12,
       "name": "EV’s Supertuskers",
-      "played": 48.9,
+      "played": 49.0,
       "played_n": 9,
       "ahead": 50.3,
       "ahead_n": 7,
       "next": "MogTeam",
-      "ahead_rank": 7
+      "ahead_rank": 6
     },
     {
       "rank": 9,
@@ -6700,7 +6700,7 @@
       "name": "MogTeam",
       "played": 49.7,
       "played_n": 9,
-      "ahead": 51.4,
+      "ahead": 51.5,
       "ahead_n": 7,
       "next": "EV’s Supertuskers",
       "ahead_rank": 2
@@ -6709,9 +6709,9 @@
       "rank": 10,
       "team_id": 7,
       "name": "ZeeBo Grit'n'Grind",
-      "played": 50.3,
+      "played": 50.2,
       "played_n": 9,
-      "ahead": 51.1,
+      "ahead": 51.2,
       "ahead_n": 7,
       "next": "Captain Dredd's Pirates",
       "ahead_rank": 4
@@ -6797,7 +6797,7 @@
           "key": "TO",
           "value": "67",
           "raw": 66.8333,
-          "z": -0.51
+          "z": -0.5
         }
       ],
       "strong": [
@@ -6841,8 +6841,8 @@
         {
           "key": "REB",
           "value": "194",
-          "raw": 194.1667,
-          "z": 1.07
+          "raw": 194.0556,
+          "z": 1.06
         },
         {
           "key": "AST",
@@ -6865,8 +6865,8 @@
         {
           "key": "TO",
           "value": "66",
-          "raw": 65.9444,
-          "z": -0.4
+          "raw": 66.0556,
+          "z": -0.41
         }
       ],
       "strong": [
@@ -6927,8 +6927,8 @@
         {
           "key": "BLK",
           "value": "24",
-          "raw": 23.8333,
-          "z": 1.13
+          "raw": 23.7222,
+          "z": 1.11
         },
         {
           "key": "TO",
@@ -6955,7 +6955,7 @@
           "key": "FG%",
           "value": ".470",
           "raw": 0.4698,
-          "z": 0.09
+          "z": 0.1
         },
         {
           "key": "FT%",
@@ -7141,7 +7141,7 @@
           "key": "TO",
           "value": "76",
           "raw": 75.7222,
-          "z": -1.6
+          "z": -1.59
         }
       ],
       "strong": [
@@ -7232,7 +7232,7 @@
         {
           "key": "FG%",
           "value": ".487",
-          "raw": 0.4867,
+          "raw": 0.4865,
           "z": 1.2
         },
         {
@@ -7256,8 +7256,8 @@
         {
           "key": "REB",
           "value": "165",
-          "raw": 164.6296,
-          "z": -0.3
+          "raw": 164.7407,
+          "z": -0.29
         },
         {
           "key": "AST",
@@ -7275,7 +7275,7 @@
           "key": "BLK",
           "value": "24",
           "raw": 24.3889,
-          "z": 1.26
+          "z": 1.27
         },
         {
           "key": "TO",
@@ -7302,8 +7302,8 @@
         {
           "key": "FG%",
           "value": ".472",
-          "raw": 0.4724,
-          "z": 0.27
+          "raw": 0.4723,
+          "z": 0.26
         },
         {
           "key": "FT%",
@@ -7345,7 +7345,7 @@
           "key": "BLK",
           "value": "10",
           "raw": 10.4815,
-          "z": -2.08
+          "z": -2.09
         },
         {
           "key": "TO",
@@ -7371,8 +7371,8 @@
         {
           "key": "FG%",
           "value": ".486",
-          "raw": 0.4862,
-          "z": 1.18
+          "raw": 0.4864,
+          "z": 1.19
         },
         {
           "key": "FT%",
@@ -7721,7 +7721,7 @@
         {
           "period_id": 9,
           "label": "Матчап 9",
-          "rating": 57.0,
+          "rating": 56.8,
           "rank": 2
         }
       ]
@@ -7843,7 +7843,7 @@
         {
           "period_id": 9,
           "label": "Матчап 9",
-          "rating": 55.0,
+          "rating": 55.4,
           "rank": 4
         }
       ]
@@ -7904,7 +7904,7 @@
         {
           "period_id": 9,
           "label": "Матчап 9",
-          "rating": 54.8,
+          "rating": 54.9,
           "rank": 5
         }
       ]
@@ -8148,7 +8148,7 @@
         {
           "period_id": 9,
           "label": "Матчап 9",
-          "rating": 48.2,
+          "rating": 47.9,
           "rank": 9
         }
       ]
