@@ -5337,74 +5337,74 @@
           "cats": [
             {
               "key": "FG%",
-              "home": ".457",
-              "away": ".419",
-              "home_raw": 0.45714286,
-              "away_raw": 0.41891892,
+              "home": ".452",
+              "away": ".409",
+              "home_raw": 0.4516129,
+              "away_raw": 0.40934066,
               "winner": "home"
             },
             {
               "key": "FT%",
-              "home": ".800",
-              "away": ".745",
-              "home_raw": 0.8,
-              "away_raw": 0.74509804,
+              "home": ".815",
+              "away": ".760",
+              "home_raw": 0.81481481,
+              "away_raw": 0.76,
               "winner": "home"
             },
             {
               "key": "3PM",
-              "home": "32",
-              "away": "25",
-              "home_raw": 32.0,
-              "away_raw": 25.0,
+              "home": "34",
+              "away": "32",
+              "home_raw": 34.0,
+              "away_raw": 32.0,
               "winner": "home"
             },
             {
               "key": "PTS",
-              "home": "312",
-              "away": "349",
-              "home_raw": 312.0,
-              "away_raw": 349.0,
+              "home": "352",
+              "away": "425",
+              "home_raw": 352.0,
+              "away_raw": 425.0,
               "winner": "away"
             },
             {
               "key": "REB",
-              "home": "154",
-              "away": "106",
-              "home_raw": 154.0,
-              "away_raw": 106.0,
+              "home": "164",
+              "away": "131",
+              "home_raw": 164.0,
+              "away_raw": 131.0,
               "winner": "home"
             },
             {
               "key": "AST",
-              "home": "52",
-              "away": "98",
-              "home_raw": 52.0,
-              "away_raw": 98.0,
+              "home": "55",
+              "away": "127",
+              "home_raw": 55.0,
+              "away_raw": 127.0,
               "winner": "away"
             },
             {
               "key": "STL",
-              "home": "19",
-              "away": "29",
-              "home_raw": 19.0,
-              "away_raw": 29.0,
+              "home": "21",
+              "away": "39",
+              "home_raw": 21.0,
+              "away_raw": 39.0,
               "winner": "away"
             },
             {
               "key": "BLK",
-              "home": "22",
-              "away": "13",
-              "home_raw": 22.0,
-              "away_raw": 13.0,
+              "home": "23",
+              "away": "16",
+              "home_raw": 23.0,
+              "away_raw": 16.0,
               "winner": "home"
             },
             {
               "key": "TO",
-              "home": "36",
-              "away": "52",
-              "home_raw": 36.0,
-              "away_raw": 52.0,
+              "home": "38",
+              "away": "72",
+              "home_raw": 38.0,
+              "away_raw": 72.0,
               "winner": "home"
             }
           ]
@@ -5434,73 +5434,73 @@
             {
               "key": "FG%",
               "home": ".505",
-              "away": ".454",
-              "home_raw": 0.5046729,
-              "away_raw": 0.45418327,
+              "away": ".475",
+              "home_raw": 0.50549451,
+              "away_raw": 0.47452229,
               "winner": "home"
             },
             {
               "key": "FT%",
-              "home": ".672",
-              "away": ".782",
-              "home_raw": 0.67213115,
-              "away_raw": 0.78181818,
+              "home": ".711",
+              "away": ".771",
+              "home_raw": 0.71052632,
+              "away_raw": 0.77108434,
               "winner": "away"
             },
             {
               "key": "3PM",
-              "home": "19",
-              "away": "21",
-              "home_raw": 19.0,
-              "away_raw": 21.0,
+              "home": "27",
+              "away": "28",
+              "home_raw": 27.0,
+              "away_raw": 28.0,
               "winner": "away"
             },
             {
               "key": "PTS",
-              "home": "276",
-              "away": "292",
-              "home_raw": 276.0,
-              "away_raw": 292.0,
+              "home": "357",
+              "away": "390",
+              "home_raw": 357.0,
+              "away_raw": 390.0,
               "winner": "away"
             },
             {
               "key": "REB",
-              "home": "122",
-              "away": "112",
-              "home_raw": 122.0,
-              "away_raw": 112.0,
+              "home": "153",
+              "away": "149",
+              "home_raw": 153.0,
+              "away_raw": 149.0,
               "winner": "home"
             },
             {
               "key": "AST",
-              "home": "66",
-              "away": "88",
-              "home_raw": 66.0,
-              "away_raw": 88.0,
+              "home": "75",
+              "away": "106",
+              "home_raw": 75.0,
+              "away_raw": 106.0,
               "winner": "away"
             },
             {
               "key": "STL",
-              "home": "23",
-              "away": "15",
-              "home_raw": 23.0,
-              "away_raw": 15.0,
+              "home": "31",
+              "away": "17",
+              "home_raw": 31.0,
+              "away_raw": 17.0,
               "winner": "home"
             },
             {
               "key": "BLK",
-              "home": "13",
-              "away": "7",
-              "home_raw": 13.0,
-              "away_raw": 7.0,
+              "home": "20",
+              "away": "13",
+              "home_raw": 20.0,
+              "away_raw": 13.0,
               "winner": "home"
             },
             {
               "key": "TO",
-              "home": "32",
-              "away": "46",
-              "home_raw": 32.0,
-              "away_raw": 46.0,
+              "home": "45",
+              "away": "59",
+              "home_raw": 45.0,
+              "away_raw": 59.0,
               "winner": "home"
             }
           ]
@@ -5513,90 +5513,90 @@
             "team_id": 1,
             "name": "Far East Dynasty",
             "abbrev": "FED",
-            "wins": 7,
-            "losses": 2,
+            "wins": 6,
+            "losses": 3,
             "ties": 0
           },
           "away": {
             "team_id": 11,
             "name": "LeBron's Loud Team",
             "abbrev": "LLT",
-            "wins": 2,
-            "losses": 7,
+            "wins": 3,
+            "losses": 6,
             "ties": 0
           },
           "winner": null,
           "cats": [
             {
               "key": "FG%",
-              "home": ".516",
-              "away": ".446",
-              "home_raw": 0.51612903,
-              "away_raw": 0.44569288,
+              "home": ".515",
+              "away": ".445",
+              "home_raw": 0.51459854,
+              "away_raw": 0.44478528,
               "winner": "home"
             },
             {
               "key": "FT%",
-              "home": ".867",
-              "away": ".788",
-              "home_raw": 0.86666667,
-              "away_raw": 0.78823529,
+              "home": ".884",
+              "away": ".816",
+              "home_raw": 0.88372093,
+              "away_raw": 0.81553398,
               "winner": "home"
             },
             {
               "key": "3PM",
-              "home": "30",
-              "away": "37",
-              "home_raw": 30.0,
-              "away_raw": 37.0,
+              "home": "33",
+              "away": "45",
+              "home_raw": 33.0,
+              "away_raw": 45.0,
               "winner": "away"
             },
             {
               "key": "PTS",
-              "home": "338",
-              "away": "342",
-              "home_raw": 338.0,
-              "away_raw": 342.0,
+              "home": "391",
+              "away": "419",
+              "home_raw": 391.0,
+              "away_raw": 419.0,
               "winner": "away"
             },
             {
               "key": "REB",
-              "home": "117",
-              "away": "113",
-              "home_raw": 117.0,
-              "away_raw": 113.0,
-              "winner": "home"
+              "home": "134",
+              "away": "142",
+              "home_raw": 134.0,
+              "away_raw": 142.0,
+              "winner": "away"
             },
             {
               "key": "AST",
-              "home": "74",
-              "away": "70",
-              "home_raw": 74.0,
-              "away_raw": 70.0,
+              "home": "88",
+              "away": "84",
+              "home_raw": 88.0,
+              "away_raw": 84.0,
               "winner": "home"
             },
             {
               "key": "STL",
-              "home": "21",
-              "away": "20",
-              "home_raw": 21.0,
-              "away_raw": 20.0,
+              "home": "23",
+              "away": "22",
+              "home_raw": 23.0,
+              "away_raw": 22.0,
               "winner": "home"
             },
             {
               "key": "BLK",
-              "home": "13",
+              "home": "16",
               "away": "10",
-              "home_raw": 13.0,
+              "home_raw": 16.0,
               "away_raw": 10.0,
               "winner": "home"
             },
             {
               "key": "TO",
-              "home": "48",
-              "away": "55",
-              "home_raw": 48.0,
-              "away_raw": 55.0,
+              "home": "57",
+              "away": "62",
+              "home_raw": 57.0,
+              "away_raw": 62.0,
               "winner": "home"
             }
           ]
@@ -5625,74 +5625,74 @@
           "cats": [
             {
               "key": "FG%",
-              "home": ".465",
-              "away": ".464",
-              "home_raw": 0.46534653,
-              "away_raw": 0.46428571,
-              "winner": "home"
+              "home": ".455",
+              "away": ".493",
+              "home_raw": 0.45454545,
+              "away_raw": 0.49275362,
+              "winner": "away"
             },
             {
               "key": "FT%",
-              "home": ".842",
-              "away": ".772",
-              "home_raw": 0.84210526,
-              "away_raw": 0.7721519,
+              "home": ".806",
+              "away": ".771",
+              "home_raw": 0.80645161,
+              "away_raw": 0.77083333,
               "winner": "home"
             },
             {
               "key": "3PM",
-              "home": "27",
-              "away": "36",
-              "home_raw": 27.0,
-              "away_raw": 36.0,
+              "home": "32",
+              "away": "44",
+              "home_raw": 32.0,
+              "away_raw": 44.0,
               "winner": "away"
             },
             {
               "key": "PTS",
-              "home": "279",
-              "away": "357",
-              "home_raw": 279.0,
-              "away_raw": 357.0,
+              "home": "387",
+              "away": "458",
+              "home_raw": 387.0,
+              "away_raw": 458.0,
               "winner": "away"
             },
             {
               "key": "REB",
-              "home": "81",
-              "away": "142",
-              "home_raw": 81.0,
-              "away_raw": 142.0,
+              "home": "126",
+              "away": "190",
+              "home_raw": 126.0,
+              "away_raw": 190.0,
               "winner": "away"
             },
             {
               "key": "AST",
-              "home": "42",
-              "away": "92",
-              "home_raw": 42.0,
-              "away_raw": 92.0,
+              "home": "58",
+              "away": "115",
+              "home_raw": 58.0,
+              "away_raw": 115.0,
               "winner": "away"
             },
             {
               "key": "STL",
-              "home": "19",
-              "away": "22",
-              "home_raw": 19.0,
-              "away_raw": 22.0,
-              "winner": "away"
+              "home": "30",
+              "away": "29",
+              "home_raw": 30.0,
+              "away_raw": 29.0,
+              "winner": "home"
             },
             {
               "key": "BLK",
-              "home": "11",
-              "away": "18",
-              "home_raw": 11.0,
-              "away_raw": 18.0,
+              "home": "17",
+              "away": "21",
+              "home_raw": 17.0,
+              "away_raw": 21.0,
               "winner": "away"
             },
             {
               "key": "TO",
-              "home": "27",
-              "away": "52",
-              "home_raw": 27.0,
-              "away_raw": 52.0,
+              "home": "38",
+              "away": "63",
+              "home_raw": 38.0,
+              "away_raw": 63.0,
               "winner": "home"
             }
           ]
@@ -5705,90 +5705,90 @@
             "team_id": 2,
             "name": "Wiener Wurtschen",
             "abbrev": "WWS",
-            "wins": 3,
-            "losses": 6,
+            "wins": 2,
+            "losses": 7,
             "ties": 0
           },
           "away": {
             "team_id": 4,
             "name": "African Camp",
             "abbrev": "ACA",
-            "wins": 6,
-            "losses": 3,
+            "wins": 7,
+            "losses": 2,
             "ties": 0
           },
           "winner": null,
           "cats": [
             {
               "key": "FG%",
-              "home": ".371",
-              "away": ".435",
-              "home_raw": 0.37113402,
-              "away_raw": 0.43457944,
+              "home": ".345",
+              "away": ".447",
+              "home_raw": 0.34453782,
+              "away_raw": 0.44680851,
               "winner": "away"
             },
             {
               "key": "FT%",
-              "home": ".760",
-              "away": ".754",
-              "home_raw": 0.76,
-              "away_raw": 0.75384615,
+              "home": ".754",
+              "away": ".753",
+              "home_raw": 0.75384615,
+              "away_raw": 0.75257732,
               "winner": "home"
             },
             {
               "key": "3PM",
-              "home": "30",
-              "away": "45",
-              "home_raw": 30.0,
-              "away_raw": 45.0,
+              "home": "34",
+              "away": "56",
+              "home_raw": 34.0,
+              "away_raw": 56.0,
               "winner": "away"
             },
             {
               "key": "PTS",
-              "home": "212",
-              "away": "280",
-              "home_raw": 212.0,
-              "away_raw": 280.0,
+              "home": "247",
+              "away": "381",
+              "home_raw": 247.0,
+              "away_raw": 381.0,
               "winner": "away"
             },
             {
               "key": "REB",
-              "home": "75",
-              "away": "87",
-              "home_raw": 75.0,
-              "away_raw": 87.0,
+              "home": "94",
+              "away": "116",
+              "home_raw": 94.0,
+              "away_raw": 116.0,
               "winner": "away"
             },
             {
               "key": "AST",
-              "home": "98",
-              "away": "67",
-              "home_raw": 98.0,
-              "away_raw": 67.0,
+              "home": "109",
+              "away": "77",
+              "home_raw": 109.0,
+              "away_raw": 77.0,
               "winner": "home"
             },
             {
               "key": "STL",
-              "home": "22",
-              "away": "21",
-              "home_raw": 22.0,
-              "away_raw": 21.0,
-              "winner": "home"
+              "home": "29",
+              "away": "30",
+              "home_raw": 29.0,
+              "away_raw": 30.0,
+              "winner": "away"
             },
             {
               "key": "BLK",
               "home": "6",
-              "away": "13",
+              "away": "20",
               "home_raw": 6.0,
-              "away_raw": 13.0,
+              "away_raw": 20.0,
               "winner": "away"
             },
             {
               "key": "TO",
-              "home": "30",
-              "away": "29",
-              "home_raw": 30.0,
-              "away_raw": 29.0,
+              "home": "40",
+              "away": "33",
+              "home_raw": 40.0,
+              "away_raw": 33.0,
               "winner": "away"
             }
           ]
@@ -5801,90 +5801,90 @@
             "team_id": 9,
             "name": "Lyubasik Titan's",
             "abbrev": "LT",
-            "wins": 5,
-            "losses": 3,
-            "ties": 1
+            "wins": 2,
+            "losses": 7,
+            "ties": 0
           },
           "away": {
             "team_id": 5,
             "name": "Na ptich'ih pravah zdes'",
             "abbrev": "DM",
-            "wins": 3,
-            "losses": 5,
-            "ties": 1
+            "wins": 7,
+            "losses": 2,
+            "ties": 0
           },
           "winner": null,
           "cats": [
             {
               "key": "FG%",
-              "home": ".472",
-              "away": ".490",
-              "home_raw": 0.472103,
-              "away_raw": 0.49047619,
+              "home": ".462",
+              "away": ".492",
+              "home_raw": 0.46209386,
+              "away_raw": 0.4916388,
               "winner": "away"
             },
             {
               "key": "FT%",
-              "home": ".831",
-              "away": ".830",
-              "home_raw": 0.83098592,
-              "away_raw": 0.82954545,
-              "winner": "home"
+              "home": ".828",
+              "away": ".845",
+              "home_raw": 0.82758621,
+              "away_raw": 0.84496124,
+              "winner": "away"
             },
             {
               "key": "3PM",
-              "home": "47",
-              "away": "46",
-              "home_raw": 47.0,
-              "away_raw": 46.0,
-              "winner": "home"
+              "home": "52",
+              "away": "57",
+              "home_raw": 52.0,
+              "away_raw": 57.0,
+              "winner": "away"
             },
             {
               "key": "PTS",
-              "home": "326",
-              "away": "325",
-              "home_raw": 326.0,
-              "away_raw": 325.0,
-              "winner": "home"
+              "home": "380",
+              "away": "460",
+              "home_raw": 380.0,
+              "away_raw": 460.0,
+              "winner": "away"
             },
             {
               "key": "REB",
-              "home": "103",
-              "away": "72",
-              "home_raw": 103.0,
-              "away_raw": 72.0,
+              "home": "129",
+              "away": "110",
+              "home_raw": 129.0,
+              "away_raw": 110.0,
               "winner": "home"
             },
             {
               "key": "AST",
-              "home": "84",
-              "away": "90",
-              "home_raw": 84.0,
-              "away_raw": 90.0,
+              "home": "101",
+              "away": "151",
+              "home_raw": 101.0,
+              "away_raw": 151.0,
               "winner": "away"
             },
             {
               "key": "STL",
-              "home": "15",
-              "away": "19",
-              "home_raw": 15.0,
-              "away_raw": 19.0,
+              "home": "21",
+              "away": "24",
+              "home_raw": 21.0,
+              "away_raw": 24.0,
               "winner": "away"
             },
             {
               "key": "BLK",
-              "home": "8",
-              "away": "8",
-              "home_raw": 8.0,
-              "away_raw": 8.0,
-              "winner": "tie"
+              "home": "9",
+              "away": "12",
+              "home_raw": 9.0,
+              "away_raw": 12.0,
+              "winner": "away"
             },
             {
               "key": "TO",
-              "home": "38",
-              "away": "40",
-              "home_raw": 38.0,
-              "away_raw": 40.0,
+              "home": "45",
+              "away": "58",
+              "home_raw": 45.0,
+              "away_raw": 58.0,
               "winner": "home"
             }
           ]
