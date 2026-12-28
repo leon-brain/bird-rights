@@ -7,12 +7,12 @@
       "abbrev": "FED",
       "manager": "Leon",
       "rank": 1,
-      "wins": 55,
-      "losses": 26,
+      "wins": 63,
+      "losses": 27,
       "ties": 0,
-      "pct": ".679",
+      "pct": ".700",
       "matchups": {
-        "w": 9,
+        "w": 10,
         "l": 0,
         "t": 0
       },
@@ -24,13 +24,13 @@
       "abbrev": "LT",
       "manager": "Roman",
       "rank": 2,
-      "wins": 52,
-      "losses": 27,
+      "wins": 55,
+      "losses": 33,
       "ties": 2,
-      "pct": ".654",
+      "pct": ".622",
       "matchups": {
         "w": 8,
-        "l": 1,
+        "l": 2,
         "t": 0
       },
       "in_playoff_zone": true
@@ -41,30 +41,13 @@
       "abbrev": "XET",
       "manager": "Nikita",
       "rank": 3,
-      "wins": 48,
-      "losses": 32,
+      "wins": 51,
+      "losses": 38,
       "ties": 1,
-      "pct": ".599",
+      "pct": ".572",
       "matchups": {
         "w": 7,
-        "l": 2,
-        "t": 0
-      },
-      "in_playoff_zone": true
-    },
-    {
-      "id": 11,
-      "name": "LeBron's Loud Team",
-      "abbrev": "LLT",
-      "manager": "LeBron Sucks",
-      "rank": 4,
-      "wins": 48,
-      "losses": 33,
-      "ties": 0,
-      "pct": ".593",
-      "matchups": {
-        "w": 5,
-        "l": 4,
+        "l": 3,
         "t": 0
       },
       "in_playoff_zone": true
@@ -74,30 +57,30 @@
       "name": "ChopLand",
       "abbrev": "CHOP",
       "manager": "Chop",
-      "rank": 5,
-      "wins": 44,
-      "losses": 35,
+      "rank": 4,
+      "wins": 49,
+      "losses": 39,
       "ties": 2,
       "pct": ".556",
       "matchups": {
-        "w": 6,
+        "w": 7,
         "l": 2,
         "t": 1
       },
       "in_playoff_zone": true
     },
     {
-      "id": 12,
-      "name": "EV’s Supertuskers",
-      "abbrev": "LJ6",
-      "manager": "Egor",
-      "rank": 6,
-      "wins": 41,
-      "losses": 40,
+      "id": 11,
+      "name": "LeBron's Loud Team",
+      "abbrev": "LLT",
+      "manager": "LeBron Sucks",
+      "rank": 5,
+      "wins": 49,
+      "losses": 41,
       "ties": 0,
-      "pct": ".506",
+      "pct": ".544",
       "matchups": {
-        "w": 4,
+        "w": 5,
         "l": 5,
         "t": 0
       },
@@ -108,14 +91,31 @@
       "name": "Na ptich'ih pravah zdes'",
       "abbrev": "DM",
       "manager": "David",
-      "rank": 7,
-      "wins": 40,
-      "losses": 41,
+      "rank": 6,
+      "wins": 46,
+      "losses": 44,
       "ties": 0,
-      "pct": ".494",
+      "pct": ".511",
+      "matchups": {
+        "w": 5,
+        "l": 5,
+        "t": 0
+      },
+      "in_playoff_zone": true
+    },
+    {
+      "id": 12,
+      "name": "EV’s Supertuskers",
+      "abbrev": "LJ6",
+      "manager": "Egor",
+      "rank": 7,
+      "wins": 45,
+      "losses": 45,
+      "ties": 0,
+      "pct": ".500",
       "matchups": {
         "w": 4,
-        "l": 5,
+        "l": 6,
         "t": 0
       },
       "in_playoff_zone": true
@@ -126,12 +126,12 @@
       "abbrev": "DRED",
       "manager": "Captain Dredd",
       "rank": 8,
-      "wins": 33,
-      "losses": 48,
+      "wins": 39,
+      "losses": 51,
       "ties": 0,
-      "pct": ".407",
+      "pct": ".433",
       "matchups": {
-        "w": 3,
+        "w": 4,
         "l": 6,
         "t": 0
       },
@@ -143,29 +143,12 @@
       "abbrev": "ZBO",
       "manager": "Max",
       "rank": 9,
-      "wins": 32,
-      "losses": 48,
+      "wins": 38,
+      "losses": 51,
       "ties": 1,
-      "pct": ".401",
+      "pct": ".428",
       "matchups": {
-        "w": 2,
-        "l": 7,
-        "t": 0
-      },
-      "in_playoff_zone": false
-    },
-    {
-      "id": 10,
-      "name": "MogTeam",
-      "abbrev": "MOG",
-      "manager": "Kolya",
-      "rank": 10,
-      "wins": 31,
-      "losses": 50,
-      "ties": 0,
-      "pct": ".383",
-      "matchups": {
-        "w": 2,
+        "w": 3,
         "l": 7,
         "t": 0
       },
@@ -176,15 +159,32 @@
       "name": "African Camp",
       "abbrev": "ACA",
       "manager": "Stepan",
-      "rank": 11,
-      "wins": 30,
-      "losses": 50,
+      "rank": 10,
+      "wins": 37,
+      "losses": 52,
       "ties": 1,
-      "pct": ".377",
+      "pct": ".417",
       "matchups": {
-        "w": 1,
+        "w": 2,
         "l": 7,
         "t": 1
+      },
+      "in_playoff_zone": false
+    },
+    {
+      "id": 10,
+      "name": "MogTeam",
+      "abbrev": "MOG",
+      "manager": "Kolya",
+      "rank": 11,
+      "wins": 34,
+      "losses": 56,
+      "ties": 0,
+      "pct": ".378",
+      "matchups": {
+        "w": 2,
+        "l": 8,
+        "t": 0
       },
       "in_playoff_zone": false
     },
@@ -194,13 +194,13 @@
       "abbrev": "WWS",
       "manager": "Artem",
       "rank": 12,
-      "wins": 28,
-      "losses": 52,
+      "wins": 30,
+      "losses": 59,
       "ties": 1,
-      "pct": ".352",
+      "pct": ".339",
       "matchups": {
         "w": 2,
-        "l": 7,
+        "l": 8,
         "t": 0
       },
       "in_playoff_zone": false
